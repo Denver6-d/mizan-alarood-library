@@ -1,6 +1,6 @@
 {
- "tag": "v1",
- "base": "https://github.com/Denver6-d/mizan-alarood-library/releases/download/v1/",
+ "tag": "v2",
+ "base": "https://github.com/Denver6-d/mizan-alarood-library/releases/download/v2/",
  "built": "2026-12-13",
  "assets": [
   {
@@ -9,8 +9,8 @@
    "title": "ديوان أبي طالب",
    "poet": "أبو طالب بن عبد المطلب",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
-   "bytes": 71173,
-   "sha256": "6debe91101b8ef19a1479b8a85c5a2c99fea28b73152c0cb0b6a997196879cff"
+   "bytes": 75736,
+   "sha256": "53af69b25e65e1d0dcf05c123770e1d339859d9f0724996afe5869b65c642398"
   },
   {
    "file": "0001awsibnhajar.db.gz",
@@ -18,8 +18,8 @@
    "title": "ديوان أوس بن حجر",
    "poet": "أوس بن حجر",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 63302,
-   "sha256": "9a22876d3c3e6cb6dc951c480bb9962c590c6706d79eb4e712698015d85ca7c0"
+   "bytes": 67052,
+   "sha256": "f39fa6d32698a9da2aeb029c8cbeba7634bee4c21131b254c9d015e7d5e4a6b6"
   },
   {
    "file": "0001harithibnhilliza.sharh-ibnahmadzuzani.db.gz",
@@ -37,8 +37,8 @@
    "title": "ديوان السليك بن عمرو",
    "poet": "السليك بن عمرو",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 2285,
-   "sha256": "42047b2caff74087e5af411d2a2896f80e1775a1f4ff599e215244ad34ee8c10"
+   "bytes": 2393,
+   "sha256": "5da85f8345c8eb856a9fcec5ef2f71ce6b6bbb3daa35e3138fae2d0b89c3369f"
   },
   {
    "file": "0001samawalibncadiya.db.gz",
@@ -46,8 +46,8 @@
    "title": "ديوان السموأل",
    "poet": "السموأل بن غريض",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 11746,
-   "sha256": "f57da443a2b82cbd9c24879c2b2dc3045129e16743d9b569f0474c2d1d3a91f6"
+   "bytes": 12920,
+   "sha256": "526eba84ddcf33c4a9f9b667ff2ad28a645d25a43a6309e95ae18f5909905bfe"
   },
   {
    "file": "0001shanfara.db.gz",
@@ -55,8 +55,8 @@
    "title": "ديوان الشنفرى",
    "poet": "الشنفرى",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 24962,
-   "sha256": "4853adf1392c73ef18091f75c21cccddc658aba9566428bf50a11f79860b87ef"
+   "bytes": 27652,
+   "sha256": "4c32aa5459cd7b7683b05bc58b103af5b0148855ed71dc918543807706003e4f"
   },
   {
    "file": "0001muthaqqibcabdi.db.gz",
@@ -64,8 +64,8 @@
    "title": "ديوان المثقب العبدي",
    "poet": "المثقب العبدي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 18064,
-   "sha256": "7e5cfca9dbd7d6a7179411dbce0329ba45ed5c04e2012129396e9dbf9dddcbc6"
+   "bytes": 19877,
+   "sha256": "ba6864fc38f0ad151863e82ecb8951716c218415564f6aa095b5a058cea88368"
   },
   {
    "file": "0001nabighadhubyani.sharh-ibncalitabrizishaybani.db.gz",
@@ -93,8 +93,8 @@
    "title": "ديوان ثابت بن جابر",
    "poet": "تأبط شرا",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 34198,
-   "sha256": "78e94efcbff4af90db078d550c7107299882afe9ce7f40bfc6e99a697355643b"
+   "bytes": 37662,
+   "sha256": "f6ac976e03dc1269c1c2047769973d0ca3aaf4a9232061b6acab03197c92754a"
   },
   {
    "file": "0001hatimtai.db.gz",
@@ -102,8 +102,8 @@
    "title": "ديوان حاتم الطائي",
    "poet": "حاتم الطائي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 40372,
-   "sha256": "8e2294ed92b687ed0b1d1b444a4775b69f8cc83627aa8186c8e758a6a3e46bc8"
+   "bytes": 44837,
+   "sha256": "a9621345dfd88f73278400bfb73fa385dbb4d15095827662d46cb50a0ac21e5d"
   },
   {
    "file": "0001hajibibnmudallil.db.gz",
@@ -111,8 +111,8 @@
    "title": "ديوان حاجب بن حبيب",
    "poet": "حاجب بن حبيب",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 3702,
-   "sha256": "2e3d4afd07168eee86b6b607dfb9370e214f885ce761630a1db62f07053e6adf"
+   "bytes": 3960,
+   "sha256": "98c3eab2913f480124a826d015f44340284b1825eec6faa99a8cde152cdc54fd"
   },
   {
    "file": "0001zuhayribnabisulma.sharh-ibnahmadzuzani.db.gz",
@@ -130,8 +130,8 @@
    "title": "ديوان سلامة بن جندل",
    "poet": "سلامة بن جندل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 24117,
-   "sha256": "f1d408a40f2d88b58d59dec767454d35e90cadd79ab38b8d18acfa7538bec044"
+   "bytes": 28369,
+   "sha256": "072c76808fed4274f8a6028ffc7c6c9bbd7c641c514a5647b193b6af591bf7ed"
   },
   {
    "file": "0001tarafaibncabd.sharh-ibnahmadzuzani.db.gz",
@@ -149,8 +149,8 @@
    "title": "ديوان طفيل الغنوي",
    "poet": "طفيل الغنوي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 41964,
-   "sha256": "000ddca1c618edb40c5ab27b3edebe2deb0e809ed2080dd2e0715ae1c35da54d"
+   "bytes": 46110,
+   "sha256": "f0b584d0121dacc031c55754f54d43dada77b2e0ae74b49eb156e5f61ef184b7"
   },
   {
    "file": "0001curwaibnward.db.gz",
@@ -158,8 +158,8 @@
    "title": "ديوان عروة بن الورد",
    "poet": "عروة بن الورد",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 26670,
-   "sha256": "df6caae71f70a0dd889d5b8899f4bd79dccc5616e1404ae17706f8a10c002ec7"
+   "bytes": 31383,
+   "sha256": "b7df9c3889658ad6540ec7c892764f2245844cc7f9d2c82adac7bcbffa7e2f5d"
   },
   {
    "file": "0001calqamafahl.db.gz",
@@ -167,8 +167,8 @@
    "title": "ديوان علقمة الفحل",
    "poet": "علقمة الفحل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 26408,
-   "sha256": "cf4677b1363dba59a7ad46e922d70fa5f4ac583a9e8e1813bb15ad7816c63bee"
+   "bytes": 26583,
+   "sha256": "7bd4f10b61d01e717e19401bcd4bc939ab66a1fb14dbb1d8269f0fd381e60b37"
   },
   {
    "file": "0001camribnqumaya.db.gz",
@@ -176,8 +176,8 @@
    "title": "ديوان عمرو بن قميئة",
    "poet": "عمرو بن قميئة",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
-   "bytes": 30676,
-   "sha256": "def1b36eb8416bd1a17b6b3d53c70335ff403ba29f015d51a14df364bf533b56"
+   "bytes": 34690,
+   "sha256": "667b18d9a76c26fc4eaa4f6fb7c2c75f0d56193913dd4f1348b8678d64523840"
   },
   {
    "file": "0001camribnkulthum.sharh-ibnahmadzuzani.db.gz",
@@ -195,8 +195,8 @@
    "title": "ديوان عمرو بن مالك",
    "poet": "عمرو بن مالك",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 19052,
-   "sha256": "3a760bf1e748f28c6e77d3786188931018d5bd7500fe55a6b8fd46e43ac6822e"
+   "bytes": 18829,
+   "sha256": "32f0e1553dc12a3bb50d01a4f006a07b61d0a833acc6dfb1e072837f75c967d2"
   },
   {
    "file": "0001cantaraibnshaddad.sharh-ibnahmadzuzani.db.gz",
@@ -214,8 +214,8 @@
    "title": "ديوان قيس بن الخطيم",
    "poet": "قيس بن الخطيم",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
-   "bytes": 36503,
-   "sha256": "7697f6f5f4d8b1c22a639cab417f0b70bff3e77daadb3e03b965e0e9fc5237db"
+   "bytes": 39800,
+   "sha256": "9b94cd14facad7cc1980d93bbd10c6fc9d642115bca032a189beede4fcc0533d"
   },
   {
    "file": "0001laqitibnyacmur.db.gz",
@@ -223,8 +223,8 @@
    "title": "ديوان لقيط بن يعمر الإيادي",
    "poet": "لقيط بن يعمر الإيادي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 8340,
-   "sha256": "9cf8091468cf38f3457aefbcf76a458c9b621d45b9d8a81418aa793d5c5c040b"
+   "bytes": 9054,
+   "sha256": "d9361ba15e9d3dc4b3e8259e03aefdbe9539600876f8281775916f49f0cae507"
   },
   {
    "file": "0001muhalhilibnrabica.db.gz",
@@ -232,8 +232,8 @@
    "title": "ديوان مهلهل بن ربيعة",
    "poet": "مهلهل بن ربيعة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 35788,
-   "sha256": "390360152a2b8ffcfe20eeed53aea93a62d20ede6034cd7cffb9af9aee270191"
+   "bytes": 38995,
+   "sha256": "e0c3f9bad4015499d00e27f2b93a7f61b1540d5e48e0d031f4a7a224293cd8d0"
   },
   {
    "file": "0005hadira.db.gz",
@@ -241,8 +241,8 @@
    "title": "ديوان الحادرة",
    "poet": "الحادرة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 11553,
-   "sha256": "1f957f7b2fa554af03c7372196b8977662b3e93813ed9b596646c9b34664901f"
+   "bytes": 12499,
+   "sha256": "b0607485bcca8b3efcb28c2401e3115dc25465ae1bf99763bef5a4242ac7361f"
   },
   {
    "file": "0007maymunibnqaysacsha.sharh-ibncalitabrizishaybani.db.gz",
@@ -260,8 +260,8 @@
    "title": "ديوان عامر بن الطفيل",
    "poet": "عامر بن الطفيل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 40563,
-   "sha256": "f714363c47fde6f0c341cccc1a828b5b3b483d66dc974f4b553dc318770e344d"
+   "bytes": 44867,
+   "sha256": "c452e83b441e74adcb2dac2fca390f7a4451b3f97d9e707d927389ef1edd9c80"
   },
   {
    "file": "0021camrzubaydi.db.gz",
@@ -269,8 +269,8 @@
    "title": "ديوان عمرو بن معدي كرب",
    "poet": "عمرو بن معدي كرب",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 13165,
-   "sha256": "811f26741b8778cd78df5b67c4004a3fb40cc2d84946f19e9be1e517fe0015f5"
+   "bytes": 12263,
+   "sha256": "9be176da73ca350a1a7b42dfadf79631522b6a0ca69e5c94ad6a31da8ec543ea"
   },
   {
    "file": "0022shammakhibndirar.db.gz",
@@ -278,8 +278,8 @@
    "title": "ديوان الشماخ بن ضرار",
    "poet": "الشماخ بن ضرار",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 62943,
-   "sha256": "e1ea3a9212a4da0b2fb0bdb0957dd8e5fa7614cd0ad0b3fec11f5b74127771b5"
+   "bytes": 71081,
+   "sha256": "ec79106be0f60015d7bf09906b541a718b0aa5573c36a1b52e66b6136686763c"
   },
   {
    "file": "0026kacbibnzuhayr.db.gz",
@@ -287,8 +287,8 @@
    "title": "ديوان كعب بن زهير",
    "poet": "كعب بن زهير",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 71232,
-   "sha256": "2f9a622bb51340bfa3314a84022a4652674bf6bb80c3ba949335a0f597a6b967"
+   "bytes": 77339,
+   "sha256": "f61eca94c344c0084518ed42d09e182f27392fec18ccfb4027142d88baeccc5a"
   },
   {
    "file": "0030curwaibnhizam.db.gz",
@@ -296,8 +296,8 @@
    "title": "ديوان عروة بن حزام",
    "poet": "عروة بن حزام",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 21076,
-   "sha256": "a5543da40480f442e474bf69b272ebf6cab703e81a25772aa39ef8283ba9af1a"
+   "bytes": 20983,
+   "sha256": "aac5adeb6e9473ec57bcb5661e463f22e90e8c49618635d90bb3a4b2e7a140a3"
   },
   {
    "file": "0037ibnmuqbil.db.gz",
@@ -305,8 +305,8 @@
    "title": "ديوان ابن مقبل",
    "poet": "ابن مقبل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 137046,
-   "sha256": "931921ef83f29cf33bebf89033f00f6a56be6109ad9661ed6da0c865e331c020"
+   "bytes": 151305,
+   "sha256": "5b42f1232b3e6e6e0e5d470230f2a3dcd6fa8574eab1160e874ccd70c2baad7c"
   },
   {
    "file": "0040caliibnabitalib.db.gz",
@@ -314,8 +314,8 @@
    "title": "ديوان علي بن أبي طالب",
    "poet": "علي بن أبي طالب",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 80440,
-   "sha256": "6422a5ac832eb0cfa1ca5de54570f3932de2e1bc724d715f88d8729cad31479a"
+   "bytes": 87811,
+   "sha256": "f056dff1e382a0a5971fedd5d9595df6ccb64be0faa331654ce8cbfa84e31aa3"
   },
   {
    "file": "0041labidibnrabica.sharh-ibnahmadzuzani.db.gz",
@@ -333,8 +333,8 @@
    "title": "ديوان الحطيئة",
    "poet": "الحطيئة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 96665,
-   "sha256": "45ce943096c575b760a4d53f9e5fd4cbaaf602b40157c92a14daa2f61def7f05"
+   "bytes": 103752,
+   "sha256": "5da7fc904b7819a02d1a605271120b4fe3cd18309936b0efed321eeba67818b8"
   },
   {
    "file": "0050khirniqbintbadr.db.gz",
@@ -342,8 +342,8 @@
    "title": "ديوان الخرنق بنت بدر",
    "poet": "الخرنق",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 7872,
-   "sha256": "e5bbcc05021c908de562fcf056568e62e3329ee03e7bca96329d54a27699cf55"
+   "bytes": 8452,
+   "sha256": "cb587f0c24f997f1f429ed9c36ad0e13cbe72de44df64508b43a2c55ce998b71"
   },
   {
    "file": "0060suwaydibnabikahil.db.gz",
@@ -351,8 +351,8 @@
    "title": "ديوان سويد بن أبي كاهل اليشكري",
    "poet": "ابن أبي كاهل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 18162,
-   "sha256": "6188d9646ac764d66b028d0f6601bfb9404dd14966c9485143daa45945bc80d4"
+   "bytes": 19683,
+   "sha256": "34268ee12ab989dfbf97c4dcac868fdafcd366e248c8ff2e75eb9c6b473dabf1"
   },
   {
    "file": "0060mucawiyaibnabisufyan.db.gz",
@@ -360,8 +360,8 @@
    "title": "ديوان معاوية بن أبي سفيان",
    "poet": "معاوية بن أبي سفيان",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 25207,
-   "sha256": "57d7a181e9d7ed4fca67b400c5578fe2cdb0f79168b92953ed0c658773e57be8"
+   "bytes": 29749,
+   "sha256": "c83e81ef4a528d17d20c3b03aef490e821d692e3fde182e53d01df0e4d47b2d9"
   },
   {
    "file": "0063abudihbiljumahi.db.gz",
@@ -369,8 +369,8 @@
    "title": "ديوان أبي دهبل الجمحي",
    "poet": "أبو دهبل الجمحي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 34254,
-   "sha256": "bc4f39de63fe1cb2b43973a4e0060a4d5ccd910781a83e2414e2e52230142254"
+   "bytes": 39436,
+   "sha256": "040620ed32dbd0822b28cc5c14430d4b39d803a45e2d9e02f5270f2ff5265dce"
   },
   {
    "file": "0068qaysibndharihlubna.db.gz",
@@ -378,8 +378,8 @@
    "title": "ديوان قيس لبنى",
    "poet": "قيس لبنى",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 40330,
-   "sha256": "18eeb60bebe0259553ef0cb7ce9004c623ae5e62a63aa118a2da73ac1ec38e80"
+   "bytes": 46472,
+   "sha256": "fe32928f70f42e8bdd9f6c39b0c986ecd5ccf9401ef9239d452247414755aebd"
   },
   {
    "file": "0069diwanabiaswadduali.db.gz",
@@ -387,8 +387,8 @@
    "title": "ديوان أبي الأسود الدؤلي",
    "poet": "أبو الأسود الدؤلي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 87607,
-   "sha256": "aef18ea4938e1b61fbea66a944e1d045cb01130bf89fe0eb75159e9d89520710"
+   "bytes": 95188,
+   "sha256": "b8e7001572c63814f3011f27f756226fc8113b64017550f0274c2b73fa8adaa3"
   },
   {
    "file": "0080uqayshirasadi.db.gz",
@@ -396,8 +396,8 @@
    "title": "ديوان الأقيشر السعدي",
    "poet": "الأقيشر السعدي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 21771,
-   "sha256": "0accc081d7fc58b5f01f74d60453bd2ee1848c2f1892cb32d33552c53df8082d"
+   "bytes": 25929,
+   "sha256": "5b054d957fc1d13e2b9ed86738767999f122b8fb81e628e6389db7ea8866f288"
   },
   {
    "file": "0080laylaakhyaliyya.db.gz",
@@ -405,8 +405,8 @@
    "title": "ديوان ليلى الأخيلية",
    "poet": "ليلى الأخيلية",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 30742,
-   "sha256": "fd50a648c6e75c579a755734f00d71822b72167f8715790236f6f7407fe886f9"
+   "bytes": 35372,
+   "sha256": "f652f7219ff60e9e85600b6f467bdbf8856b9082b5af64f8b7f4ed88d7aee82f"
   },
   {
    "file": "0082jamilbuthayna.db.gz",
@@ -414,8 +414,8 @@
    "title": "ديوان جميل بثينة",
    "poet": "جميل بثينة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 79357,
-   "sha256": "1bfe230be767db1dba7995a639f81574e388dda21e2689425c681c85e1f4b316"
+   "bytes": 86822,
+   "sha256": "7e8d52ec1d44b89c781b072729e87f76b69a86cb278e2763a77cc8aa04583455"
   },
   {
    "file": "0090akhtalshacir.db.gz",
@@ -423,8 +423,8 @@
    "title": "ديوان الأخطل",
    "poet": "الأخطل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 218529,
-   "sha256": "04dd3116c973c8465aee15b9403931e8d837e9a7390594e20af834bcdada6827"
+   "bytes": 238305,
+   "sha256": "ef855a76896b26ab4732f8ead145b6040c6930bd4f982b6d31d067ecd0301bee"
   },
   {
    "file": "0090racinumayrishacir.db.gz",
@@ -432,8 +432,8 @@
    "title": "ديوان الراعي النميري",
    "poet": "الراعي النميري",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 142895,
-   "sha256": "0011100b19f14ecb536c94dade07e2e89872162b5a1afe240fd285b02f8ba013"
+   "bytes": 158133,
+   "sha256": "47ea21318ae8b0bc5cf7fac149ce9bf0479b4abec89bc3903d38b8e380fdcdd2"
   },
   {
    "file": "0090waddahyaman.db.gz",
@@ -441,8 +441,8 @@
    "title": "ديوان وضاح اليمن",
    "poet": "وضاح اليمن",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 28503,
-   "sha256": "1fa567ff09264add2a6a65e9d5c4d61ff6d110eb9068b7d56738bbda6e60df9f"
+   "bytes": 33415,
+   "sha256": "44366314240361d69a1edbc625939927901d63d3871394c3bfd0dcc5bc6c8955"
   },
   {
    "file": "0093ibnabirabica.db.gz",
@@ -450,8 +450,8 @@
    "title": "ديوان عمر ابن أبي ربيعة",
    "poet": "عمر بن أبي ربيعة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 334683,
-   "sha256": "a1b7fe18ab06dc29f9e77cc31387be567ef18307d0de40c78cd8052cb4262563"
+   "bytes": 365177,
+   "sha256": "a17bcdeced9554c7c4401989bf43eab745038a57edf0ca5b07ce326dc45da6e8"
   },
   {
    "file": "0095cadiibnriqac.db.gz",
@@ -459,8 +459,8 @@
    "title": "ديوان عدي بن الرقاع",
    "poet": "عدي بن الرقاع",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 35830,
-   "sha256": "f5c109c88df819a0fb0228bb368e898b5e561534627100436c8534fcbcacf02a"
+   "bytes": 39508,
+   "sha256": "1db0d204adcdb8d6ff588d0ef1fc065b4c88be07c7b92522e6b4328787437003"
   },
   {
    "file": "ws-65c586f96d.db.gz",
@@ -468,8 +468,8 @@
    "title": "ديوان علي بن الحسين (زين العابدين)",
    "poet": "علي بن الحسين (زين العابدين)",
    "licence": "CC BY-SA 4.0",
-   "bytes": 11013,
-   "sha256": "19f02ae274526e42489c872ccb293af5979b3d1827ba8a488f30b3bb611fff75"
+   "bytes": 11015,
+   "sha256": "0ce4047cdb9369c2f799b4002caf67b5a552cb8761e0af2a41576e9a960c0060"
   },
   {
    "file": "0105ahwasansari.db.gz",
@@ -477,8 +477,8 @@
    "title": "ديوان الأحوص",
    "poet": "الأحوص",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 85911,
-   "sha256": "4518076b14361e434b9249cdc19d8a4a0209b3eda2790a61b01fb6e93b2442b8"
+   "bytes": 96957,
+   "sha256": "267d499f8b1f8b6e02dfe708b2d6958befdf21cdf469d5ade1530a99fbb25ad6"
   },
   {
    "file": "0105kuthayyircazza.db.gz",
@@ -486,8 +486,8 @@
    "title": "ديوان كثير عزة",
    "poet": "كثير عزة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 175513,
-   "sha256": "252040a2aa914485e5adfa109b5f9e3e24d1e917408996dd0ea9bc5ba6f9772d"
+   "bytes": 195728,
+   "sha256": "9b8860fb2824725a0f742761fc2bcce1b598720574b9b777e2196bc25597c342"
   },
   {
    "file": "0110farazdaq.db.gz",
@@ -495,8 +495,8 @@
    "title": "ديوان الفرزدق",
    "poet": "الفرزدق",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 70599,
-   "sha256": "378a078047466803e0eb088cc1ea3629dbb113a927b3f2ae5e2b6a3efe4a2605"
+   "bytes": 77247,
+   "sha256": "0e15b50b978fa8e9a0adbdcb1e93ade5261244073fa2b0c0cf103c705f6026dc"
   },
   {
    "file": "0110jarirshacir.db.gz",
@@ -504,8 +504,8 @@
    "title": "ديوان جرير بشرح محمد بن حبيب",
    "poet": "جرير",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 463064,
-   "sha256": "123e4315da2accac69640fcbea7de7b832e791f3e48172589ff433548f7efaec"
+   "bytes": 509054,
+   "sha256": "2615d36bdbd531077bfa5522a923473116709a32f073dba2c3d62d185ae2fd27"
   },
   {
    "file": "0117dhurumma.db.gz",
@@ -513,8 +513,8 @@
    "title": "ديوان ذو الرمة",
    "poet": "ذو الرمة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 249430,
-   "sha256": "ed26ad094cdeabf27166f035097cf7029049ec5b399641fc3742cd99b773538c"
+   "bytes": 278919,
+   "sha256": "664b02a1792d0a9b519470ada0436fa942eaad37cfe1e1b3d0422c5ca747df6b"
   },
   {
    "file": "0125tirimmah.db.gz",
@@ -522,8 +522,8 @@
    "title": "ديوان الطرماح",
    "poet": "الطرماح",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 132320,
-   "sha256": "a261d5b2ef8eddc9d240c506f9f99db448efbbeed63f0a495140a1f25a47722e"
+   "bytes": 148806,
+   "sha256": "76881b84a9de8301e570e9800c4380795ddf313a5a26de8e10e66ce7b8e4ef97"
   },
   {
    "file": "0125nabighashaybani.db.gz",
@@ -531,8 +531,8 @@
    "title": "ديوان النابغة الشيباني",
    "poet": "النابغة الشيباني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 114389,
-   "sha256": "63923a28735f7f3202e1e5fad1da6207e1141b25c4fda7eb5de7540203ea1956"
+   "bytes": 126425,
+   "sha256": "44b2540b54205d4774626d6db6bb47548857b00d260f4c6e4a89039f8f3bad2b"
   },
   {
    "file": "0130curwaibnudhayna.db.gz",
@@ -540,8 +540,8 @@
    "title": "ديوان عروة بن أذينة",
    "poet": "عروة بن أذينة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 76936,
-   "sha256": "6124f02549d3d0555ae9deb96c067b2353b7d3e7d085e3885d25e7a3deefb033"
+   "bytes": 84551,
+   "sha256": "b1e70c1fb3a3d784f6be30d3b2e0b0f9414fe542892de822f597dded5faf9ce6"
   },
   {
    "file": "0130ibnbashirkhariji.db.gz",
@@ -549,8 +549,8 @@
    "title": "ديوان محمد بن بشير الخارجي",
    "poet": "محمد بن بشير الخارجي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 32979,
-   "sha256": "09f1c13284c34d82f5a8944b493740d5e55681f16710a016247c90768ed2e680"
+   "bytes": 36238,
+   "sha256": "f388e4f9f3a67061f15f31d92b48d07441aa07f56202b02cf389bfe846697492"
   },
   {
    "file": "0167bashsharibnburdshacir.db.gz",
@@ -558,8 +558,8 @@
    "title": "ديوان بشار بن برد",
    "poet": "بشار بن برد",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 589484,
-   "sha256": "5901b4178f469eef7e16aeb5a927c0ba10f93df2bd8362a043fe08708bcde7ee"
+   "bytes": 648025,
+   "sha256": "00a8c26b1820922fdf26df20d5224d267dba5adefb7997386023f48292ff552d"
   },
   {
    "file": "0173sayyidhimyari.db.gz",
@@ -567,8 +567,8 @@
    "title": "ديوان السيد الحميري",
    "poet": "السيد الحميري",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 172250,
-   "sha256": "6d9358c6e2055233c97c9b09ed5ff8082888ebac25e0dd226260a9126dfd437b"
+   "bytes": 190711,
+   "sha256": "018529737afc368ce50450723d13b6d85c14b986695bfb75ceb5cbf1bbaf4eaf"
   },
   {
    "file": "0180abushamaqmaq.db.gz",
@@ -576,8 +576,8 @@
    "title": "ديوان أبي الشمقمق",
    "poet": "أبو الشمقمق",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 23547,
-   "sha256": "8b0e4736fb5eb1af4f55d5a60245edc419469a544129edc5c0b6c941204c6652"
+   "bytes": 27490,
+   "sha256": "af64f167c22f12c7475a561c5b4fdd677eea812c59d3c99aac84c2f59dd53422"
   },
   {
    "file": "0181ibnmubarak.db.gz",
@@ -585,8 +585,8 @@
    "title": "ديوان عبد الله بن المبارك",
    "poet": "ابن المبارك",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 13112,
-   "sha256": "5e2f23dc706322583e824add3c045f4717c77a7edf89f25c6c6cd53dda17e573"
+   "bytes": 14223,
+   "sha256": "9df8ebe80c179a892906b40cd99b35eb8baf9e6e3f36b65c632101d1652ddf71"
   },
   {
    "file": "0182marwanibnabihafsa.db.gz",
@@ -594,8 +594,8 @@
    "title": "ديوان مروان ابن أبي حفصة",
    "poet": "مروان ابن أبي حفصة",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
-   "bytes": 63135,
-   "sha256": "2052275e79eeb10e0baf04371862b9d6a9bca6cc0d3723de14d125e9210f7a6a"
+   "bytes": 68965,
+   "sha256": "4492e1af2282def4cf9c1ee1bfd4eeaa6923fdbc6dcdc7d050678408a1af2df8"
   },
   {
    "file": "0183abuhayyanumayri.db.gz",
@@ -603,8 +603,8 @@
    "title": "شعر أبي حية النميري",
    "poet": "أبو حية النميري",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 80568,
-   "sha256": "9a979f054d6aac92f23d9a2766ad91cdbda0de8bfcb7826a67568264c080b7ae"
+   "bytes": 91313,
+   "sha256": "5a2e21d77f8d43ec47075cfdba1abc4cb21748ca71589d9b1ab301fa5017aab3"
   },
   {
    "file": "0192ibnahnaf.db.gz",
@@ -612,8 +612,8 @@
    "title": "ديوان أبي الفضل بن الأحنف",
    "poet": "أبو الفضل بن الأحنف",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 145129,
-   "sha256": "a7a85007e6b906d38cd2b7ed55e2b34d6875ba86daea5c99cc034923f3eebc55"
+   "bytes": 156804,
+   "sha256": "878014d997aa28e86cdfeaab808564d46226c75422948b0821ca3013e6742d23"
   },
   {
    "file": "0198rabicaraqqi.db.gz",
@@ -621,8 +621,8 @@
    "title": "ديوان ربيعة الرقي",
    "poet": "ربيعة الرقي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 30442,
-   "sha256": "c34e16758e579bad17cf3c56748c9a0c2a907f24a75376154a440ea8815ebd01"
+   "bytes": 33267,
+   "sha256": "27e8a82cd63179d00bc973bb7a03e6a74bca466ce11fb6862c96ac3bef594b96"
   },
   {
    "file": "0200abushis.db.gz",
@@ -630,8 +630,8 @@
    "title": "ديوان أبي الشيص الخزاعي",
    "poet": "أبو الشيص الخزاعي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 47507,
-   "sha256": "a3c47a235f31953f03fe9f522aaa4906765a7628ccee4ca4de4a7b52c659b2c8"
+   "bytes": 49667,
+   "sha256": "c245e69afb36543d50fa2acfa5f8efc8f2124c9a178241e5c35e4c9f2fb63cd9"
   },
   {
    "file": "0204shafici.db.gz",
@@ -639,8 +639,8 @@
    "title": "ديوان الإمام الشافعي",
    "poet": "الشافعي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 43279,
-   "sha256": "e15dd2068d3253d2060a2fd43ddb078b39cfa756acc0177484b27cdafe955b2c"
+   "bytes": 49525,
+   "sha256": "68dd1c7a047482eda48e8482097ce9a6169a4038b3bd631df20d9ed7f168264a"
   },
   {
    "file": "0210culayyabintmahdi.db.gz",
@@ -648,8 +648,8 @@
    "title": "ديوان علية بنت المهدي",
    "poet": "علية بنت المهدي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 29232,
-   "sha256": "0d5fbb3f4d85ded4916fc744e6413187c87b941821ea59878837182ec1dbce77"
+   "bytes": 29761,
+   "sha256": "7f1cbcad0321f077ac6f811968082114a02df57e794c2aaf008f5a4fd966fed6"
   },
   {
    "file": "0211abucatahiya.db.gz",
@@ -657,8 +657,8 @@
    "title": "ديوان أبي العتاهية",
    "poet": "أبو العتاهية",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 114609,
-   "sha256": "630e9886ed18eaa5fcfd390297df75684a1e818ec1d4ae0a312e8721443f7568"
+   "bytes": 124751,
+   "sha256": "337b3caa1dad6a3b15e3e41afda37eef4ae1980f2fdf11d006c91db632ac8a32"
   },
   {
    "file": "0213ibnjabalashacir.db.gz",
@@ -666,8 +666,8 @@
    "title": "ديوان علي بن جبلة",
    "poet": "علي بن جبلة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 9172,
-   "sha256": "0ee2bd3099726030a5e0ebcded4fd4651e0edf470466d731c14eee9081564fa8"
+   "bytes": 10018,
+   "sha256": "7f3ad74f974a285cc1e77caf3bce94c7985f238511e8e49d9e5df0a0b8887bcd"
   },
   {
    "file": "0215ibnhazimbahili.db.gz",
@@ -675,8 +675,8 @@
    "title": "ديوان محمد بن حازم الباهلي",
    "poet": "محمد بن حازم الباهلي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 40056,
-   "sha256": "091603166f60ca449d2d3274c3eca43677eb5304a15279ca903e639a7a3056a7"
+   "bytes": 46173,
+   "sha256": "e1458c6b8d48885f24a368f7d664cfb8aeef8feaf9006594dcff70c3f3e6437f"
   },
   {
    "file": "0235dikjinn.db.gz",
@@ -684,8 +684,8 @@
    "title": "ديوان ديك الجن",
    "poet": "ديك الجن",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 80323,
-   "sha256": "fd1b5c0a18199c2654bcb9ae9b6bedd2709729c69ab3549c46939bca63a1c174"
+   "bytes": 90466,
+   "sha256": "f598885b5909e041847945b0c44bad3280633b3d443e0032b23736b6de786f1a"
   },
   {
    "file": "0239cumaraibncaqil.db.gz",
@@ -693,8 +693,8 @@
    "title": "ديوان عمارة بن عقيل",
    "poet": "عمارة بن عقيل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 41321,
-   "sha256": "98ba9d653fbbc3e0e1bd9ee5cc4ff19d976d3db1b3298494729b7e13b8f86110"
+   "bytes": 45380,
+   "sha256": "f8b223163bc2218cbd0517516ebe9f5ef26bcf0b8eeb8775227849e084e7d993"
   },
   {
    "file": "0240cabdsamadibnmucadhdhal.db.gz",
@@ -702,8 +702,8 @@
    "title": "ديوان عبد الصمد بن المعذل",
    "poet": "عبد الصمد بن المعذل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 73569,
-   "sha256": "32bc03f65da06d15c6915f932468281ca039ca2b3d5a1a35294543ba24511d09"
+   "bytes": 77380,
+   "sha256": "71c502fbb88538757ea01909b64340ffd1960f14983eb1907fe0eb0b51ede5d5"
   },
   {
    "file": "0246dicbilkhuzaci.db.gz",
@@ -711,8 +711,8 @@
    "title": "ديوان دعبل بن علي",
    "poet": "دعبل الخزاعي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 113325,
-   "sha256": "62eddd618b08a74f691c67bb26bd5a3be116eb39e40ce477750ba7fe808db51d"
+   "bytes": 124285,
+   "sha256": "c2b3c142879e43ed7a8ccc366aa1b29d4e7e58980e147918ac00037ab7a28ac8"
   },
   {
    "file": "ws-309dfe5dd6.db.gz",
@@ -720,8 +720,8 @@
    "title": "ديوان الإمام علي الهادي",
    "poet": "الإمام علي الهادي",
    "licence": "CC BY-SA 4.0",
-   "bytes": 2724,
-   "sha256": "ade5ebede1c228a0f5ab7a320eafa9ce53bbfc45f133e620b55dbb943a631897"
+   "bytes": 2754,
+   "sha256": "9106f1b5472038f9fa763ba8a5ae7a3116042e11d45424f6b72ead14053e20fa"
   },
   {
    "file": "0283ibnrumi.db.gz",
@@ -729,8 +729,8 @@
    "title": "ديوان ابن الرومي",
    "poet": "ابن الرومي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 2693947,
-   "sha256": "2db647f192b33fa8bb2ccbad4c8dc60d352d5e606a37982139303deec5aae29e"
+   "bytes": 2967880,
+   "sha256": "4b0214c9927712c53b5e535f9cbb734b0d470b7c27c8f25f6f298c1cd33a26e0"
   },
   {
    "file": "0296ibnmuctazz.db.gz",
@@ -738,8 +738,8 @@
    "title": "ديوان ابن المعتز",
    "poet": "ابن المعتز",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 407050,
-   "sha256": "467dab7dfb965568556e836883b6355eeeff7b718192837983abb20e8c5c24a7"
+   "bytes": 444124,
+   "sha256": "14f8a4014e51b1787056ff2398e4c051fc1a9ffe5d7ffb0bacf3e964610fe255"
   },
   {
    "file": "0321ibnduraydazdi.db.gz",
@@ -747,8 +747,8 @@
    "title": "ديوان ابن دريد",
    "poet": "ابن دريد",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 90723,
-   "sha256": "04de49f384965a2ed1fbf3306eb4163ca25aeab12b3bb04e9950435b8a8f229d"
+   "bytes": 98370,
+   "sha256": "0d20026fabbb0cb710b497c70a491d26698f25e60085ee576d1bc8d72dbe4849"
   },
   {
    "file": "0328ibncabdrabbih.db.gz",
@@ -756,18 +756,18 @@
    "title": "ديوان ابن عبد ربه",
    "poet": "ابن عبد ربه الأندلسي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 166314,
-   "sha256": "606574aa5924009192d364fc43dffe747aa1a339e88e73ee6b3b2787cd1a473f"
+   "bytes": 183144,
+   "sha256": "adcc11d794f524a144f101aa79926fee977503a07096a3780d91f87f18290274"
   },
   {
    "file": "0354mutanabbi.sharh-ibnahmadwahidinaysaburi.db.gz",
    "kind": "commentary",
    "title": "شرح ديوان المتنبي",
-   "poet": "أبو الطيب المتنبي",
+   "poet": "المتنبي",
    "commentator": "الواحدي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 611527,
-   "sha256": "5b3a8e09bdc497de4f0f056de9fb3711e23c12d283e33144f81319a76f570f8a"
+   "bytes": 611518,
+   "sha256": "f2898deb63ddf8ed85935e95d1587463fd5503a219cf119a53ae421a1ace90ce"
   },
   {
    "file": "0360kushajimshacir.db.gz",
@@ -775,8 +775,8 @@
    "title": "ديوان كشاجم",
    "poet": "كشاجم",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 255206,
-   "sha256": "f6d3403572fc52eeb750b069928ed6aefef1c7ffd9f41378b73e1a4866bedbd9"
+   "bytes": 281047,
+   "sha256": "6079c07194561cf252c497ad67c157e58c6e32f18f1d9d79d57f7b6bd8d4bc6f"
   },
   {
    "file": "0362ibnhaniandalusi.db.gz",
@@ -784,8 +784,8 @@
    "title": "ديوان ابن هانئ الأندلسي",
    "poet": "ابن هانئ الأندلسي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 316908,
-   "sha256": "04101ea79fcc368703e9d1a78c8ede98fc2c56ba7d094da13d67044591ab84f1"
+   "bytes": 349817,
+   "sha256": "ccd5e405106f8f6dc633c88c4724c8d4658436aa3486de3db6e17d3224f0438e"
   },
   {
    "file": "0362sariraffa.db.gz",
@@ -793,8 +793,8 @@
    "title": "ديوان السري الرفاء",
    "poet": "السري الرفاء",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 593818,
-   "sha256": "56bdf8ee999dd7452f5fe49b6e87c5aaf685289b2de0b3e988b5db6adb062f86"
+   "bytes": 655135,
+   "sha256": "08dee1cc9be0437f9dc1316fa3b4bbe94a555e9bdaf2bdd3aeccc81836036586"
   },
   {
    "file": "0380khalidiyyan.db.gz",
@@ -802,8 +802,8 @@
    "title": "ديوان الخالديان",
    "poet": "الخالديان",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 72979,
-   "sha256": "e69f5ec6b4b85fe89e504d489d5036485add2b19e78ac9ac240c7e302686fa5c"
+   "bytes": 78554,
+   "sha256": "9a5164a4ce2c63d69db870ea559a055acb89ae5099eb71bd4aee912203109665"
   },
   {
    "file": "0385wawadimashqi.db.gz",
@@ -811,8 +811,8 @@
    "title": "ديوان الواواء الدمشقي",
    "poet": "الوأواء الدمشقي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 146242,
-   "sha256": "d426f58a268193f875d5f3b5142350a8e8d563c4a71efd1b6d655035a210c57a"
+   "bytes": 160635,
+   "sha256": "efed64761844e1645dd8cbd99a228a65858eca55986c4901e786c47f41da702d"
   },
   {
    "file": "0398badiczamanhamadhani.db.gz",
@@ -820,8 +820,8 @@
    "title": "ديوان بديع الزمان الهمذاني",
    "poet": "بديع الزمان الهمذاني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 133768,
-   "sha256": "cd869221e0d8a74a04e1671d922cc426db77af38004777b0eca732d51e004d35"
+   "bytes": 146733,
+   "sha256": "b2375c2bd63f3184adc6797b0f5dea0ad02652a4b42507fdb78436467c4c203a"
   },
   {
    "file": "0400ibnmuhammadbusti.db.gz",
@@ -829,8 +829,8 @@
    "title": "قصيدة عنوان الحكم",
    "poet": "البستي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 8800,
-   "sha256": "16463134a75cbf53c34b531fd9d4d7eb1a0040d50832e0eaa0ba73b7be965de6"
+   "bytes": 9527,
+   "sha256": "c379b117ff8bec365fb458213c1781c0171eb44cc763f1a7f723b2a40e0c6846"
   },
   {
    "file": "0406sharifradi.db.gz",
@@ -838,8 +838,8 @@
    "title": "ديوان الشريف الرضي",
    "poet": "الشريف الرضي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1327940,
-   "sha256": "4eafe3fcbf49f9b9e111f1440ae18cc12076247e72515eea28a86565e3340fbd"
+   "bytes": 1465360,
+   "sha256": "47d4adb2d655559497ac447d51a6ef228fbedf92c9fe4cf17cce6ebb5fb4be5f"
   },
   {
    "file": "0416caliibnmuhammadtihami.db.gz",
@@ -847,8 +847,8 @@
    "title": "ديوان علي بن محمد التهامي",
    "poet": "علي بن محمد التهامي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 241149,
-   "sha256": "b0658327d5f70a1349e1c63d23ad0a6223f72afc0b97f6bcad1b4ad52f232a8b"
+   "bytes": 265214,
+   "sha256": "94dfe59c0ea58f93f24a830d8ea5c6ae6d6465409792ba1609a3eeb91c639f69"
   },
   {
    "file": "0421ibndarrajqastali.db.gz",
@@ -856,8 +856,8 @@
    "title": "ديوان ابن دارج القسطلي",
    "poet": "ابن دارج القسطلي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 514484,
-   "sha256": "2d163dd20f4cd14f75d6d0ed92236e10697cec412bb97a3f9bbccfa366c36321"
+   "bytes": 567771,
+   "sha256": "cfe52110118edcf21bbd501aa875aade505cdecad9da36229e0b9dc441bde678"
   },
   {
    "file": "0426ibnshuhaydashjaci.db.gz",
@@ -865,8 +865,8 @@
    "title": "ديوان ابن شهيد",
    "poet": "ابن شهيد",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 89253,
-   "sha256": "d69b091faf4ae67187c00d4ee2b00df78caa78693d18c92e8301924384091cb9"
+   "bytes": 97292,
+   "sha256": "0c780a5754b66e67d18bc81a722388f8393b8defaf9d17c7b4a02d6dd5c7f80c"
   },
   {
    "file": "0428mihyardaylami.db.gz",
@@ -874,8 +874,8 @@
    "title": "ديوان مهيار الديلمي",
    "poet": "مهيار الديلمي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1795020,
-   "sha256": "521011deac8688dc57cebd2ce59d4d60ac70020f2cece97c92d0147da57a44e2"
+   "bytes": 1969854,
+   "sha256": "5a0ecebe9403ac48e1335d31b8c4442aa9a13860bce8e14023c8d19baafdfeed"
   },
   {
    "file": "0429abumansurthacalibi.db.gz",
@@ -883,8 +883,8 @@
    "title": "ديوان أبي منصور الثعالبي",
    "poet": "الثعالبي، أبو منصور",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 44820,
-   "sha256": "dc08f28fd606798eb3ea4939c84bb1df8aa885663572dd8cbca0b5bf37e544b4"
+   "bytes": 46592,
+   "sha256": "e7681f7615aeb36b052b323c7ae7cf1f1c073834a1c83e86b016a76d4c260a77"
   },
   {
    "file": "0436abufadlmikali.db.gz",
@@ -892,8 +892,8 @@
    "title": "ديوان أبي الفضل الميكالي",
    "poet": "أبو الفضل الميكالي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 65069,
-   "sha256": "f5d186f5893f74c676812746bd163e8682ca054a323a62f1073b595c6cb181b8"
+   "bytes": 72570,
+   "sha256": "88ae89870563e2c39a2570493256f25d33eb96fbc1807cf8e7b8f5a0918d5d4a"
   },
   {
    "file": "0436sharifmurtada.db.gz",
@@ -901,8 +901,8 @@
    "title": "ديوان الشريف المرتضى",
    "poet": "الشريف المرتضى",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1066477,
-   "sha256": "50f378ec9418c6bf66e28b073c66bf021999eb1fcf6d70f08d84a1fb2f3b9f0a"
+   "bytes": 1179855,
+   "sha256": "1d58435c111e13cc6506f543a9fc35b73e7c4a4a7f1bc1a59f57259bebc194c0"
   },
   {
    "file": "0457ibnabihasina.db.gz",
@@ -910,8 +910,8 @@
    "title": "ديوان ابن أبي حصينة",
    "poet": "ابن أبي حصينة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 363826,
-   "sha256": "763d1e80267f19ee842bbdbb89489e44436bcdc6edf013c4b776a234639b6ef4"
+   "bytes": 398798,
+   "sha256": "7cfa09fbe39e23c1896c5c90d6d53464c57d23288dfd2796a7462cdb63496fc7"
   },
   {
    "file": "0460abuishaqilbiri.db.gz",
@@ -919,8 +919,8 @@
    "title": "ديوان أبي إسحاق الإلبيري",
    "poet": "أبو اسحاق الالبيري",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 78618,
-   "sha256": "be956dc59c48df9d7999efb26d385c7913a2a844121dd550e24c330c44ba6fbb"
+   "bytes": 85504,
+   "sha256": "713ae3ab6e72c44574fc56a4323d3a4af4a42bbb14d29f57cf3115bc75761b21"
   },
   {
    "file": "0463ibnrashiqqayrawani.db.gz",
@@ -928,8 +928,8 @@
    "title": "ديوان ابن رشيق القيرواني الأزدي",
    "poet": "ابن رشيق القيرواني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 56468,
-   "sha256": "cf4e619d563e9472cc3babc6d661fddfcb5281f594ff8bc0c93b04816f85cf7c"
+   "bytes": 61694,
+   "sha256": "2053611f322dddc48ac84b9751cc8d7f4fdddcbb5a5173ec436343515d624ca3"
   },
   {
    "file": "0466ibnsinankhafaji.db.gz",
@@ -937,8 +937,8 @@
    "title": "ديوان عبد الله الخفاجي",
    "poet": "ابن سنان الخفاجي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 221299,
-   "sha256": "47ff4e9b6b774b3eb1251770741e3451feb26217cea0e37cfa4000f12bb700af"
+   "bytes": 243598,
+   "sha256": "1c0f624f1b913db74485679ac60adfd59835924f1a61822c1535587ebe9ed871"
   },
   {
    "file": "0467ibnhasanbakharzi.db.gz",
@@ -946,8 +946,8 @@
    "title": "ديوان الباخرزي",
    "poet": "الباخرزي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 117096,
-   "sha256": "294456b338f1de159398d3d53fb06b691140e8489c32b1a3f3b61ce5fd8ae96c"
+   "bytes": 127368,
+   "sha256": "d0248549aab1728127b9c4d5587e03947bcbc7680381386037726de1f022b23e"
   },
   {
    "file": "0473ibnhayyus.db.gz",
@@ -955,8 +955,8 @@
    "title": "ديوان ابن حيوس",
    "poet": "ابن حيوس",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 600874,
-   "sha256": "e8aa61583f3e86ba98f73b109c59cdaf1b9f5831203c84f0fa6db1a650901c6c"
+   "bytes": 666128,
+   "sha256": "96edb9c71508446ad1e8e3ce94a9d7a42f57ac146a4aee3b60ebf2c1404ec7e3"
   },
   {
    "file": "0480ibnhaddadqaysi.db.gz",
@@ -964,8 +964,8 @@
    "title": "ديوان الحداد القيسي",
    "poet": "الحداد القيسي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 67226,
-   "sha256": "031290b725712a2f6af62c0fd6375e8db9e628fddb66ebb408d9bdb1c5fc8b7e"
+   "bytes": 76313,
+   "sha256": "ebdd1a05f54f2a367d8e9245524f3768d5f768db20ab06c09d1b22e7cca2c7ed"
   },
   {
    "file": "ws-fdea8766b9.db.gz",
@@ -973,8 +973,8 @@
    "title": "ديوان المعتمد بن عباد",
    "poet": "المعتمد بن عباد",
    "licence": "CC BY-SA 4.0",
-   "bytes": 4792,
-   "sha256": "e8370acf407b7bbfc7134138299dd6bee2a02a554b23b08a25e60be1b7ed70f3"
+   "bytes": 4919,
+   "sha256": "fdd647eb3e3ac6c4ffa9c5c0c7ef80a657f5ca2287f4480573677a969f4dd625"
   },
   {
    "file": "0507abiwardishacir.db.gz",
@@ -982,8 +982,8 @@
    "title": "ديوان الأبيوردي",
    "poet": "الأبيوردي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 551433,
-   "sha256": "ea8434f4918a97551a788ef7c0f32f64169d4dd5e1429ef5793d3bd47be494bb"
+   "bytes": 613883,
+   "sha256": "342247a7598e4e9b9b6e564ae0b6af670c8bcb0a773fd1e231ec50f9698c5b59"
   },
   {
    "file": "0517ibnkhayyatshacir.db.gz",
@@ -991,8 +991,8 @@
    "title": "ديوان ابن الخياط",
    "poet": "ابن الخياط",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 274277,
-   "sha256": "0b45ddfd1b4d2096859856aed5a09ca4067f9fb737deb432812f1d84df37c0c3"
+   "bytes": 301114,
+   "sha256": "bd7cda18f8b9f348815a56c8dc877926d72862104355c8ce652505f36ade0bce"
   },
   {
    "file": "0527ibnhamdis.db.gz",
@@ -1000,8 +1000,8 @@
    "title": "ديوان عبد الجبار بن حمديس",
    "poet": "عبد الجبار بن حمديس",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 521969,
-   "sha256": "048456229339e13984c3f889b6a5292f76bc72bba1f316a268421515b50b7f28"
+   "bytes": 572139,
+   "sha256": "3803dd272475ae33dd7dd0cb3d9e021464c2e139767e94101590d782243fbc84"
   },
   {
    "file": "0528ibnzaqqaqbalansi.db.gz",
@@ -1009,8 +1009,8 @@
    "title": "ديوان ابن الزقاق البلنسي",
    "poet": "ابن الزقاق البلنسي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 80464,
-   "sha256": "4306278c329f6e38babcb8a7f3c28400646052880aae647953ae146380b19b18"
+   "bytes": 87674,
+   "sha256": "62cfde12410d28e732fcefe9f5ace47b408bcc17064202b5136e3269163db925"
   },
   {
    "file": "0528hakamibnabisalt.db.gz",
@@ -1018,8 +1018,8 @@
    "title": "ديوان الحكم بن أبي الصلت",
    "poet": "الحكم بن أبي الصلت",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 127342,
-   "sha256": "cf4ff2be5ac76a87c1ef1e85ec7c6f1d6370fea94480e8d16573d023b3286cea"
+   "bytes": 140674,
+   "sha256": "e9cc6fb2d07ae366809bdf70981455060669886d91b4147496b65296e536c727"
   },
   {
    "file": "0533ibnkhafajashacir.db.gz",
@@ -1027,8 +1027,8 @@
    "title": "ديوان ابن خفاجة",
    "poet": "ابن خفاجة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 78808,
-   "sha256": "c3113ad1505d013a19e18142ad62af9161477d2d027b3966cfa902570facb21e"
+   "bytes": 89203,
+   "sha256": "216df97a7dd311ee1fffc500b682983d35be5dfdf415390d94d00b4b829a07af"
   },
   {
    "file": "0548ibnqaysaranishacir.db.gz",
@@ -1036,8 +1036,8 @@
    "title": "ديوان ابن القيسراني",
    "poet": "ابن القيسراني أبو عبد الله",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 195304,
-   "sha256": "d837091f67a8a92675e1804caf78347ecbd8698cf1ff0b878ae22e4a22b3590d"
+   "bytes": 218437,
+   "sha256": "016246bed75253e9dcce89141bd8d9e45961c05b54996f680c398cf73b400e37"
   },
   {
    "file": "0567carqalakalbi.db.gz",
@@ -1045,8 +1045,8 @@
    "title": "ديوان عرقلة الكلبي",
    "poet": "عرقلة الكلبي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 91019,
-   "sha256": "120929e37fe303e63942ac281c9f55cac5793d5490360ed6b985e07f9aec1502"
+   "bytes": 98779,
+   "sha256": "db3b11928afbc8ba6fb42c134e9d486ded8c91e084739e39dda2db0bc3982f72"
   },
   {
    "file": "0572rusafibalansi.db.gz",
@@ -1054,8 +1054,8 @@
    "title": "ديوان الرصافي البلنسي",
    "poet": "الرصافي البلنسي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 61279,
-   "sha256": "fc885d59ad293c2b4d33a2b8fc56682c2ecd6535da1d321cd5a60aba2b0860b8"
+   "bytes": 66257,
+   "sha256": "6a16b25c94a895fc5090856d120f79eea4f48a437622614cb7db5a3dd79b4508"
   },
   {
    "file": "ws-44f5154ebe.db.gz",
@@ -1063,8 +1063,8 @@
    "title": "ديوان نشوان بن سعيد الحميري",
    "poet": "نشوان بن سعيد الحميري",
    "licence": "CC BY-SA 4.0",
-   "bytes": 24404,
-   "sha256": "dd69208cee3246ec273d59adb57178223d95b0d5b3ef60e63e683e803416e1cc"
+   "bytes": 26610,
+   "sha256": "8c213d892751a27d43ba47bcf9982b6d62b8d09d3af2e7ff89e1d1778ad33102"
   },
   {
    "file": "0583sibtibntacawidhishacir.db.gz",
@@ -1072,8 +1072,8 @@
    "title": "ديوان سبط ابن التعاويذي",
    "poet": "سبط ابن التعاويذي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 327224,
-   "sha256": "8861e44c4aa839c1fc8d9d35b13121631754452523153031a9f8cbf8096b5646"
+   "bytes": 359503,
+   "sha256": "ed1434411f1d853ed9568dc2a0dc1124e2880a4d4f91a1eb782dbb521cd63a08"
   },
   {
    "file": "0584ibnmunqidhshayzari.db.gz",
@@ -1081,8 +1081,8 @@
    "title": "ديوان أسامة بن منقذ",
    "poet": "أسامة بن منقذ",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 328983,
-   "sha256": "006704e1350baf01ed42f5114a4a445bd09b4b5d595fd9e633c71be6a23da363"
+   "bytes": 361594,
+   "sha256": "888c6d00c854729aa71369522c4f3c5b6a5edd643539afadd130ef26f9634842"
   },
   {
    "file": "0597cimaddinkatibisfahani.db.gz",
@@ -1090,8 +1090,8 @@
    "title": "ديوان عماد الدين الأصبهاني",
    "poet": "عماد الدين الأصبهاني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 319869,
-   "sha256": "c44d9ac090e0195f3eec97949acaf9c902a70e76607f1ff317b893e12ef06d60"
+   "bytes": 350031,
+   "sha256": "dd4cceb2057cea81b440a4b6b997778e918f20b5a2eae2afe4b0ef7418f77026"
   },
   {
    "file": "0619ibnnabih.db.gz",
@@ -1099,8 +1099,8 @@
    "title": "ديوان ابن النبيه",
    "poet": "ابن النبيه",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 165899,
-   "sha256": "0bbd98ffcdf63e10fcc7bff0de4f0c88238c4bdffb1f22288b7615a723d4faab"
+   "bytes": 180374,
+   "sha256": "0841d289d11836ab7bae611dae7ae92ffcf67ce7f93af520802edf6abe7cfa4d"
   },
   {
    "file": "0630ibncunayn.db.gz",
@@ -1108,8 +1108,8 @@
    "title": "ديوان ابن عنين",
    "poet": "ابن عنين",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 175475,
-   "sha256": "6899afb39ee1afc4b6e9f8fa346ec86e3afe5075ee7b4b425d199d14598ea1b6"
+   "bytes": 192741,
+   "sha256": "999cfa235247541ff25d4937b8f493d34eb3b8c18b593a4e65734e777e6fbe05"
   },
   {
    "file": "0638ibncarabi.db.gz",
@@ -1117,8 +1117,8 @@
    "title": "ديوان محيي الدين بن عربي",
    "poet": "محيي الدين بن عربي",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
-   "bytes": 728339,
-   "sha256": "dde36162f0ec633b193f600c1fbf4c70e7854049a9bc08b272907cec408458ef"
+   "bytes": 798352,
+   "sha256": "6a68b807b97f828ffe66d5e3cd3e0f0344662a505807506e0a98e035fcf63f43"
   },
   {
    "file": "0649ibnsahlandalusi.db.gz",
@@ -1126,8 +1126,8 @@
    "title": "ديوان ابن سهل الأندلسي",
    "poet": "ابن سهل الأندلسي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 202812,
-   "sha256": "1bca4a7979c1e6bf1d25b74606faac09394c942e148e0605c95f25bac21a66e9"
+   "bytes": 224136,
+   "sha256": "d7111773356817924e554413e55e4078838b21d1dabf534f8136580786ba627c"
   },
   {
    "file": "0656bahadinzuhayr.db.gz",
@@ -1135,8 +1135,8 @@
    "title": "ديوان بهاء الدين",
    "poet": "بهاء الدين زهير",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 304613,
-   "sha256": "d620ffc7e6984c212669ca3236bb7fbe9311187720a828096c752c365b6fb3bf"
+   "bytes": 333769,
+   "sha256": "ff151ccd016d06d3abba1beccc75e9806e5ac8605612b596a78e0e3cf18f7ddd"
   },
   {
    "file": "0688shabzarif.db.gz",
@@ -1144,8 +1144,8 @@
    "title": "ديوان الشاب الظريف",
    "poet": "الشاب الظريف",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 223877,
-   "sha256": "f238304323df1aba616032a6674bcce5936e188ece23ad17513d8c3c8f0a5701"
+   "bytes": 243285,
+   "sha256": "5c89ee31b611425c8f35e0fd70052de6a275b632ae3897709452aebc74c29908"
   },
   {
    "file": "0696sharafdinbusiri.db.gz",
@@ -1153,8 +1153,8 @@
    "title": "ديوان البوصيري",
    "poet": "البوصيري شرف الدين",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 248147,
-   "sha256": "a3a2af19f1605accd0dd54dc4543661e7ca87b3512c1f90ec996e36817d8d09b"
+   "bytes": 272069,
+   "sha256": "ce26456e054756ac3b37e90584b20435f7c5e0034e2dd6f00f70e64e5b253ed7"
   },
   {
    "file": "0750safidinhilli.db.gz",
@@ -1162,8 +1162,8 @@
    "title": "ديوان صفي الدين الحلي",
    "poet": "صفي الدين الحلي",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
-   "bytes": 718646,
-   "sha256": "cc2ba2e20f0f25769bd863d034256aadab42a56908f937cad4b02e887e323c98"
+   "bytes": 784995,
+   "sha256": "5bb09ccff52066517f010f17c307e9552ee82408d56611beea42ff58575adef6"
   },
   {
    "file": "0768ibnnubatashacir.db.gz",
@@ -1171,8 +1171,8 @@
    "title": "ديوان ابن نباتة المصري",
    "poet": "ابن نباتة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1115028,
-   "sha256": "e4adbe41cc103a070611b9a7a2b24aa0b4b4b7e2814576b4dfc86339d49ff850"
+   "bytes": 1217777,
+   "sha256": "b6fbb5e1cbf1595489a2e48ac191325eda46012c1308b9be3c696566e32fb451"
   },
   {
    "file": "0776lisandinibnkhatib.db.gz",
@@ -1180,8 +1180,8 @@
    "title": "ديوان لسان الدين الخطيب",
    "poet": "لسان الدين بن الخطيب",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 422705,
-   "sha256": "1bcfcae17cd1efce8bd4e64bfbce4dea01d17c727e81213f988fa72b5bce2c0e"
+   "bytes": 464556,
+   "sha256": "87bad5b2e5b3dfae3afaf8d3233dc35d9d9bf723ab9bb7aed56dd707905c72d9"
   },
   {
    "file": "0795ibnzumruq.db.gz",
@@ -1189,8 +1189,8 @@
    "title": "ديوان ابن زمرك",
    "poet": "ابن زمرك",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 267805,
-   "sha256": "ecd5d84aefa72231d9833b8075410cd7e2875732b695e842038637fcf0153eb7"
+   "bytes": 293623,
+   "sha256": "d33094f276843e4f771a97a904fa0fdc156e4b59e0156cf220edd7df78dff25e"
   },
   {
    "file": "0830buraciyamanishacir.db.gz",
@@ -1198,8 +1198,8 @@
    "title": "ديوان البرعي",
    "poet": "البرعي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 344990,
-   "sha256": "d31712bc50f7332677582e05f29b006a4b8a4cef987a2cfa6f795e41164c4e1a"
+   "bytes": 381208,
+   "sha256": "becb4a012e6cd325ceeab350493096612175fd81418ca0d0db9c887dbaed9eb0"
   },
   {
    "file": "1079habalshacir.db.gz",
@@ -1207,8 +1207,8 @@
    "title": "ديوان الهبل",
    "poet": "الهبل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 318017,
-   "sha256": "bdfdefb70e5fc74a19a0c92273ba8ad2120469818477dd289c139845b6afd77b"
+   "bytes": 349128,
+   "sha256": "76bbe6bca46e5125e1ed3d95078de530e5cd323d1d72fe51d3651c2459026ff6"
   },
   {
    "file": "1087ibnmactuqshacir.db.gz",
@@ -1216,8 +1216,8 @@
    "title": "ديوان ابن معتوق",
    "poet": "ابن معتوق",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 318277,
-   "sha256": "dd898f247c059989dee99a4fab1f528147b90cd5928785f6b8488c204a76d544"
+   "bytes": 346928,
+   "sha256": "d74c9bd92f9ede31bc8de0971d4e33d9466616d3e5a44b435eb1a9e4bca4bb49"
   },
   {
    "file": "1119ibnmacsum.db.gz",
@@ -1225,8 +1225,8 @@
    "title": "ديوان ابن معصوم المدني",
    "poet": "ابن معصوم المدني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 352577,
-   "sha256": "a8bc04de3bbdf7b05ef444439672ee280b41e2de7ea0566d53614e1905b5311d"
+   "bytes": 387628,
+   "sha256": "6ad54877e9f0453a5836eb0b4741888206c3f12216076cf227b28fd5fd3afecd"
   },
   {
    "file": "1143cabdghaninabulusi.db.gz",
@@ -1234,8 +1234,8 @@
    "title": "ديوان عبد الغني النابلسي",
    "poet": "النابلسي، عبد الغني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 964631,
-   "sha256": "05797b841b240e810d4c114ba379421862d44fd5cc18664b2a47dc1136364bee"
+   "bytes": 1049300,
+   "sha256": "efe967fdea5a7278ddd848a477df9ea3089f1d94acbf1a1fe4575cfbfd225b42"
   },
   {
    "file": "ws-e06863182a.db.gz",
@@ -1243,8 +1243,8 @@
    "title": "ديوان الجيلالي السباعي",
    "poet": "الجيلالي السباعي",
    "licence": "CC BY-SA 4.0",
-   "bytes": 7447,
-   "sha256": "7b77046c3c02b403e060d9673b45b8fa412aa38999939cdca262ad5b85ba7901"
+   "bytes": 7787,
+   "sha256": "86798d819a37a193f9ceffff65b8c0cc7bbeb69f9d0835e3513766341f4ad20d"
   },
   {
    "file": "ws-0a774c9536.db.gz",
@@ -1252,8 +1252,8 @@
    "title": "ديوان الصارم القرضاب في نحر من سب أكارم الأصحاب",
    "poet": "عثمان بن سند",
    "licence": "CC BY-SA 4.0",
-   "bytes": 206334,
-   "sha256": "b3f07209f708548e9dede3df5e274ab62d86b39734a936f46676a32d5832de60"
+   "bytes": 209881,
+   "sha256": "803b990480bd57f5f1bcc9bdd877ea5c3ccfbe261c8cbe25be678a9a348a328b"
   },
   {
    "file": "1264calinabhanitanufi.db.gz",
@@ -1261,8 +1261,8 @@
    "title": "ديوان التنوفي لعلي النبهاني",
    "poet": "علي بن ناصر النبهاني التنوفي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 38401,
-   "sha256": "b950461addac736f1ce90d40d888092f16a2aec8d322dba511a0bdd16b8b7a39"
+   "bytes": 41238,
+   "sha256": "fb1b2fd644e982804e5c0032bca5b51fb8fe6376917f728debc28e09096d9428"
   },
   {
    "file": "1285ibnmushrifshacir.db.gz",
@@ -1270,8 +1270,8 @@
    "title": "ديوان ابن مشرف",
    "poet": "ابن مشرف",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 308352,
-   "sha256": "4fbeadc90d6d02a4143c3f96607cbfb1fa403f35a1272eddccaab0dacf46fe64"
+   "bytes": 340672,
+   "sha256": "c2dad372154d5162f8cb293921e1fac30447eb6688921a407095ea46100b74dc"
   },
   {
    "file": "1290cabdghaffarakhras.db.gz",
@@ -1279,8 +1279,8 @@
    "title": "ديوان عبد الغفار الأخرس",
    "poet": "عبد الغفار الأخرس",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 917144,
-   "sha256": "ee73177c2e1d592cd3bc97f8ff8dbcf2e94559701e0aabb2f5757c03a6a84597"
+   "bytes": 1013084,
+   "sha256": "0e7315b7c02c2cdb831ff7e10c81107ccc3a97ee449292516d241e94fc3f3d29"
   },
   {
    "file": "1304haydaribnsulaymanhilli.db.gz",
@@ -1288,8 +1288,8 @@
    "title": "ديوان حيدر بن سليمان الحلي",
    "poet": "حيدر بن سليمان الحلي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 627883,
-   "sha256": "5ea25b711f9aa07f59175bf59157cc0bd2937ea0915639618d447fd3d9362340"
+   "bytes": 691815,
+   "sha256": "15104b304d634eb0bc4f741e684b19ce5c61dfe4f5cdcc08cbc75adfcd0ff26c"
   }
  ]
 }
