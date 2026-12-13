@@ -1,6 +1,6 @@
 {
- "tag": "v2",
- "base": "https://github.com/Denver6-d/mizan-alarood-library/releases/download/v2/",
+ "tag": "v3",
+ "base": "https://github.com/Denver6-d/mizan-alarood-library/releases/download/v3/",
  "built": "2026-12-13",
  "assets": [
   {
@@ -10,7 +10,8 @@
    "poet": "أبو طالب بن عبد المطلب",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
    "bytes": 75736,
-   "sha256": "53af69b25e65e1d0dcf05c123770e1d339859d9f0724996afe5869b65c642398"
+   "sha256": "53af69b25e65e1d0dcf05c123770e1d339859d9f0724996afe5869b65c642398",
+   "tag": "v2"
   },
   {
    "file": "0001awsibnhajar.db.gz",
@@ -19,7 +20,8 @@
    "poet": "أوس بن حجر",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 67052,
-   "sha256": "f39fa6d32698a9da2aeb029c8cbeba7634bee4c21131b254c9d015e7d5e4a6b6"
+   "sha256": "f39fa6d32698a9da2aeb029c8cbeba7634bee4c21131b254c9d015e7d5e4a6b6",
+   "tag": "v2"
   },
   {
    "file": "0001harithibnhilliza.sharh-ibnahmadzuzani.db.gz",
@@ -28,8 +30,9 @@
    "poet": "الحارث بن حلزة اليشكري",
    "commentator": "الزوزني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 10893,
-   "sha256": "7bb04346881f7aaf087bc4691fdb2f995332d3cf12bb943813bbeb3d8c9cd6ae"
+   "bytes": 10867,
+   "sha256": "d1697100bd00bafa4d6563bc2ff751a22fd4d138c0cc2b795cc7595a7f2d6656",
+   "tag": "v3"
   },
   {
    "file": "0001sulaykibnsulaka.db.gz",
@@ -38,7 +41,8 @@
    "poet": "السليك بن عمرو",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 2393,
-   "sha256": "5da85f8345c8eb856a9fcec5ef2f71ce6b6bbb3daa35e3138fae2d0b89c3369f"
+   "sha256": "5da85f8345c8eb856a9fcec5ef2f71ce6b6bbb3daa35e3138fae2d0b89c3369f",
+   "tag": "v2"
   },
   {
    "file": "0001samawalibncadiya.db.gz",
@@ -47,7 +51,8 @@
    "poet": "السموأل بن غريض",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 12920,
-   "sha256": "526eba84ddcf33c4a9f9b667ff2ad28a645d25a43a6309e95ae18f5909905bfe"
+   "sha256": "526eba84ddcf33c4a9f9b667ff2ad28a645d25a43a6309e95ae18f5909905bfe",
+   "tag": "v2"
   },
   {
    "file": "0001shanfara.db.gz",
@@ -55,8 +60,9 @@
    "title": "ديوان الشنفرى",
    "poet": "الشنفرى",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 27652,
-   "sha256": "4c32aa5459cd7b7683b05bc58b103af5b0148855ed71dc918543807706003e4f"
+   "bytes": 29617,
+   "sha256": "2cacf883f12484596a1308b7f855f43b5089f7afbacd5018fcb4c250ff184245",
+   "tag": "v3"
   },
   {
    "file": "0001muthaqqibcabdi.db.gz",
@@ -65,7 +71,8 @@
    "poet": "المثقب العبدي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 19877,
-   "sha256": "ba6864fc38f0ad151863e82ecb8951716c218415564f6aa095b5a058cea88368"
+   "sha256": "ba6864fc38f0ad151863e82ecb8951716c218415564f6aa095b5a058cea88368",
+   "tag": "v2"
   },
   {
    "file": "0001nabighadhubyani.sharh-ibncalitabrizishaybani.db.gz",
@@ -74,8 +81,9 @@
    "poet": "النابغة الذبياني",
    "commentator": "الخطيب التبريزي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 6367,
-   "sha256": "b97b355d4d8795791e3453bde3e563754abbfee109d78d64e78daa5ebb9b1806"
+   "bytes": 6322,
+   "sha256": "885553706291631fcf5662c015b3feb838cd86026cf543bd65ee39a725e1d29a",
+   "tag": "v3"
   },
   {
    "file": "0001imruqaysibnhujr.sharh-ibnahmadzuzani.db.gz",
@@ -84,8 +92,9 @@
    "poet": "امرؤ القيس",
    "commentator": "الزوزني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 30985,
-   "sha256": "27dd0ae155b9204c3fb1292940d6c56a1aadf118780909ec2b498e6bfb37e5fb"
+   "bytes": 29954,
+   "sha256": "34bb8fd78afeb7f16e5328ac52e4236e76dc5f0d2f2f1f28ce4be0d3a1805e14",
+   "tag": "v3"
   },
   {
    "file": "0001taabbatasharran.db.gz",
@@ -94,7 +103,8 @@
    "poet": "تأبط شرا",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 37662,
-   "sha256": "f6ac976e03dc1269c1c2047769973d0ca3aaf4a9232061b6acab03197c92754a"
+   "sha256": "f6ac976e03dc1269c1c2047769973d0ca3aaf4a9232061b6acab03197c92754a",
+   "tag": "v2"
   },
   {
    "file": "0001hatimtai.db.gz",
@@ -103,7 +113,8 @@
    "poet": "حاتم الطائي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 44837,
-   "sha256": "a9621345dfd88f73278400bfb73fa385dbb4d15095827662d46cb50a0ac21e5d"
+   "sha256": "a9621345dfd88f73278400bfb73fa385dbb4d15095827662d46cb50a0ac21e5d",
+   "tag": "v2"
   },
   {
    "file": "0001hajibibnmudallil.db.gz",
@@ -112,7 +123,8 @@
    "poet": "حاجب بن حبيب",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 3960,
-   "sha256": "98c3eab2913f480124a826d015f44340284b1825eec6faa99a8cde152cdc54fd"
+   "sha256": "98c3eab2913f480124a826d015f44340284b1825eec6faa99a8cde152cdc54fd",
+   "tag": "v2"
   },
   {
    "file": "0001zuhayribnabisulma.sharh-ibnahmadzuzani.db.gz",
@@ -121,8 +133,9 @@
    "poet": "زهير بن أبي سلمى",
    "commentator": "الزوزني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 15850,
-   "sha256": "75dbe382c79037961ab2f2d7326a4b275b5051f561b9913580fdfbeed4c2ff57"
+   "bytes": 14205,
+   "sha256": "53fbad929090c34207948c9aaab5423e5e91d82faf7dc41f53db28e02706403f",
+   "tag": "v3"
   },
   {
    "file": "0001salamaibnjandal.db.gz",
@@ -131,7 +144,8 @@
    "poet": "سلامة بن جندل",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 28369,
-   "sha256": "072c76808fed4274f8a6028ffc7c6c9bbd7c641c514a5647b193b6af591bf7ed"
+   "sha256": "072c76808fed4274f8a6028ffc7c6c9bbd7c641c514a5647b193b6af591bf7ed",
+   "tag": "v2"
   },
   {
    "file": "0001tarafaibncabd.sharh-ibnahmadzuzani.db.gz",
@@ -140,8 +154,9 @@
    "poet": "طرفة بن العبد",
    "commentator": "الزوزني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 23464,
-   "sha256": "acdc38e0108ab98305ec023e67c1e9879045bb72315ec2362f3634b19dec1847"
+   "bytes": 22356,
+   "sha256": "ce9b47c6eff9a70037170cc1e681f06d3135d12424d1c60ba5458eedabcfa5b0",
+   "tag": "v3"
   },
   {
    "file": "0001tufaylghanawi.db.gz",
@@ -150,7 +165,8 @@
    "poet": "طفيل الغنوي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 46110,
-   "sha256": "f0b584d0121dacc031c55754f54d43dada77b2e0ae74b49eb156e5f61ef184b7"
+   "sha256": "f0b584d0121dacc031c55754f54d43dada77b2e0ae74b49eb156e5f61ef184b7",
+   "tag": "v2"
   },
   {
    "file": "0001curwaibnward.db.gz",
@@ -159,7 +175,8 @@
    "poet": "عروة بن الورد",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 31383,
-   "sha256": "b7df9c3889658ad6540ec7c892764f2245844cc7f9d2c82adac7bcbffa7e2f5d"
+   "sha256": "b7df9c3889658ad6540ec7c892764f2245844cc7f9d2c82adac7bcbffa7e2f5d",
+   "tag": "v2"
   },
   {
    "file": "0001calqamafahl.db.gz",
@@ -168,7 +185,8 @@
    "poet": "علقمة الفحل",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 26583,
-   "sha256": "7bd4f10b61d01e717e19401bcd4bc939ab66a1fb14dbb1d8269f0fd381e60b37"
+   "sha256": "7bd4f10b61d01e717e19401bcd4bc939ab66a1fb14dbb1d8269f0fd381e60b37",
+   "tag": "v2"
   },
   {
    "file": "0001camribnqumaya.db.gz",
@@ -177,7 +195,8 @@
    "poet": "عمرو بن قميئة",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
    "bytes": 34690,
-   "sha256": "667b18d9a76c26fc4eaa4f6fb7c2c75f0d56193913dd4f1348b8678d64523840"
+   "sha256": "667b18d9a76c26fc4eaa4f6fb7c2c75f0d56193913dd4f1348b8678d64523840",
+   "tag": "v2"
   },
   {
    "file": "0001camribnkulthum.sharh-ibnahmadzuzani.db.gz",
@@ -186,8 +205,9 @@
    "poet": "عمرو بن كلثوم",
    "commentator": "الزوزني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 12614,
-   "sha256": "4ed2b178c31e3ee915cfd4ccc6db282b87a733882a4717a7eb568c69a4fa4b29"
+   "bytes": 12544,
+   "sha256": "7422b406e3def3550d98162d6ede09a70647cb3730e046b4c3d6b241174979f9",
+   "tag": "v3"
   },
   {
    "file": "0001camribnmalik.db.gz",
@@ -196,7 +216,8 @@
    "poet": "عمرو بن مالك",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 18829,
-   "sha256": "32f0e1553dc12a3bb50d01a4f006a07b61d0a833acc6dfb1e072837f75c967d2"
+   "sha256": "32f0e1553dc12a3bb50d01a4f006a07b61d0a833acc6dfb1e072837f75c967d2",
+   "tag": "v2"
   },
   {
    "file": "0001cantaraibnshaddad.sharh-ibnahmadzuzani.db.gz",
@@ -205,8 +226,9 @@
    "poet": "عنترة بن شداد",
    "commentator": "الزوزني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 14814,
-   "sha256": "5570815860ef65251ff65953cd1f86727728d19dcbaff1d6e5f526a12f114c03"
+   "bytes": 13953,
+   "sha256": "5d195e042684907782a3becd2d3b82902889c489e49e5f0073b70a97296eb33e",
+   "tag": "v3"
   },
   {
    "file": "0001qaysibnkhatim.db.gz",
@@ -215,7 +237,8 @@
    "poet": "قيس بن الخطيم",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
    "bytes": 39800,
-   "sha256": "9b94cd14facad7cc1980d93bbd10c6fc9d642115bca032a189beede4fcc0533d"
+   "sha256": "9b94cd14facad7cc1980d93bbd10c6fc9d642115bca032a189beede4fcc0533d",
+   "tag": "v2"
   },
   {
    "file": "0001laqitibnyacmur.db.gz",
@@ -224,7 +247,8 @@
    "poet": "لقيط بن يعمر الإيادي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 9054,
-   "sha256": "d9361ba15e9d3dc4b3e8259e03aefdbe9539600876f8281775916f49f0cae507"
+   "sha256": "d9361ba15e9d3dc4b3e8259e03aefdbe9539600876f8281775916f49f0cae507",
+   "tag": "v2"
   },
   {
    "file": "0001muhalhilibnrabica.db.gz",
@@ -233,7 +257,8 @@
    "poet": "مهلهل بن ربيعة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 38995,
-   "sha256": "e0c3f9bad4015499d00e27f2b93a7f61b1540d5e48e0d031f4a7a224293cd8d0"
+   "sha256": "e0c3f9bad4015499d00e27f2b93a7f61b1540d5e48e0d031f4a7a224293cd8d0",
+   "tag": "v2"
   },
   {
    "file": "0005hadira.db.gz",
@@ -242,7 +267,8 @@
    "poet": "الحادرة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 12499,
-   "sha256": "b0607485bcca8b3efcb28c2401e3115dc25465ae1bf99763bef5a4242ac7361f"
+   "sha256": "b0607485bcca8b3efcb28c2401e3115dc25465ae1bf99763bef5a4242ac7361f",
+   "tag": "v2"
   },
   {
    "file": "0007maymunibnqaysacsha.sharh-ibncalitabrizishaybani.db.gz",
@@ -251,8 +277,9 @@
    "poet": "الأعشى",
    "commentator": "الخطيب التبريزي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 8646,
-   "sha256": "a66287852c19b063c1c891322682d31434d1adb35e2d97fa7489cfc13491d352"
+   "bytes": 8313,
+   "sha256": "07c4d9023300ad4049a5204615f93486e51fbca1c55095ebed27e49b1bc06aef",
+   "tag": "v3"
   },
   {
    "file": "0011camiribntufayl.db.gz",
@@ -260,8 +287,9 @@
    "title": "ديوان عامر بن الطفيل",
    "poet": "عامر بن الطفيل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 44867,
-   "sha256": "c452e83b441e74adcb2dac2fca390f7a4451b3f97d9e707d927389ef1edd9c80"
+   "bytes": 44720,
+   "sha256": "380e38387061ca122ec01b9049a5309cc40342c3fe03a71dc5403b11c68da103",
+   "tag": "v3"
   },
   {
    "file": "0021camrzubaydi.db.gz",
@@ -270,7 +298,8 @@
    "poet": "عمرو بن معدي كرب",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 12263,
-   "sha256": "9be176da73ca350a1a7b42dfadf79631522b6a0ca69e5c94ad6a31da8ec543ea"
+   "sha256": "9be176da73ca350a1a7b42dfadf79631522b6a0ca69e5c94ad6a31da8ec543ea",
+   "tag": "v2"
   },
   {
    "file": "0022shammakhibndirar.db.gz",
@@ -279,7 +308,8 @@
    "poet": "الشماخ بن ضرار",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 71081,
-   "sha256": "ec79106be0f60015d7bf09906b541a718b0aa5573c36a1b52e66b6136686763c"
+   "sha256": "ec79106be0f60015d7bf09906b541a718b0aa5573c36a1b52e66b6136686763c",
+   "tag": "v2"
   },
   {
    "file": "0026kacbibnzuhayr.db.gz",
@@ -288,7 +318,8 @@
    "poet": "كعب بن زهير",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 77339,
-   "sha256": "f61eca94c344c0084518ed42d09e182f27392fec18ccfb4027142d88baeccc5a"
+   "sha256": "f61eca94c344c0084518ed42d09e182f27392fec18ccfb4027142d88baeccc5a",
+   "tag": "v2"
   },
   {
    "file": "0030curwaibnhizam.db.gz",
@@ -297,7 +328,8 @@
    "poet": "عروة بن حزام",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 20983,
-   "sha256": "aac5adeb6e9473ec57bcb5661e463f22e90e8c49618635d90bb3a4b2e7a140a3"
+   "sha256": "aac5adeb6e9473ec57bcb5661e463f22e90e8c49618635d90bb3a4b2e7a140a3",
+   "tag": "v2"
   },
   {
    "file": "0037ibnmuqbil.db.gz",
@@ -306,7 +338,8 @@
    "poet": "ابن مقبل",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 151305,
-   "sha256": "5b42f1232b3e6e6e0e5d470230f2a3dcd6fa8574eab1160e874ccd70c2baad7c"
+   "sha256": "5b42f1232b3e6e6e0e5d470230f2a3dcd6fa8574eab1160e874ccd70c2baad7c",
+   "tag": "v2"
   },
   {
    "file": "0040caliibnabitalib.db.gz",
@@ -315,7 +348,8 @@
    "poet": "علي بن أبي طالب",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 87811,
-   "sha256": "f056dff1e382a0a5971fedd5d9595df6ccb64be0faa331654ce8cbfa84e31aa3"
+   "sha256": "f056dff1e382a0a5971fedd5d9595df6ccb64be0faa331654ce8cbfa84e31aa3",
+   "tag": "v2"
   },
   {
    "file": "0041labidibnrabica.sharh-ibnahmadzuzani.db.gz",
@@ -324,8 +358,9 @@
    "poet": "لبيد بن ربيعة العامري",
    "commentator": "الزوزني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 28787,
-   "sha256": "1b79fa924d932ac48c29c443223bfd00a73e9891d979e6492f080f7680a2b7b0"
+   "bytes": 23179,
+   "sha256": "c8fae4928938202feac1f0667f89697e4fbae280727ba53fefe727a99ce016e4",
+   "tag": "v3"
   },
   {
    "file": "0045jarwalibnawshutaya.db.gz",
@@ -334,7 +369,8 @@
    "poet": "الحطيئة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 103752,
-   "sha256": "5da7fc904b7819a02d1a605271120b4fe3cd18309936b0efed321eeba67818b8"
+   "sha256": "5da7fc904b7819a02d1a605271120b4fe3cd18309936b0efed321eeba67818b8",
+   "tag": "v2"
   },
   {
    "file": "0050khirniqbintbadr.db.gz",
@@ -343,7 +379,8 @@
    "poet": "الخرنق",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 8452,
-   "sha256": "cb587f0c24f997f1f429ed9c36ad0e13cbe72de44df64508b43a2c55ce998b71"
+   "sha256": "cb587f0c24f997f1f429ed9c36ad0e13cbe72de44df64508b43a2c55ce998b71",
+   "tag": "v2"
   },
   {
    "file": "0060suwaydibnabikahil.db.gz",
@@ -352,7 +389,8 @@
    "poet": "ابن أبي كاهل",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 19683,
-   "sha256": "34268ee12ab989dfbf97c4dcac868fdafcd366e248c8ff2e75eb9c6b473dabf1"
+   "sha256": "bdb41c8e410c763d2083c9121d66c64b66d9564941cd0b96f34ae6df4c295ffb",
+   "tag": "v3"
   },
   {
    "file": "0060mucawiyaibnabisufyan.db.gz",
@@ -361,7 +399,8 @@
    "poet": "معاوية بن أبي سفيان",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 29749,
-   "sha256": "c83e81ef4a528d17d20c3b03aef490e821d692e3fde182e53d01df0e4d47b2d9"
+   "sha256": "c83e81ef4a528d17d20c3b03aef490e821d692e3fde182e53d01df0e4d47b2d9",
+   "tag": "v2"
   },
   {
    "file": "0063abudihbiljumahi.db.gz",
@@ -369,8 +408,9 @@
    "title": "ديوان أبي دهبل الجمحي",
    "poet": "أبو دهبل الجمحي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 39436,
-   "sha256": "040620ed32dbd0822b28cc5c14430d4b39d803a45e2d9e02f5270f2ff5265dce"
+   "bytes": 38817,
+   "sha256": "a0596e06f94c299ce97a910d25bb929d0ffc4b5324d61336ab868e10364692f8",
+   "tag": "v3"
   },
   {
    "file": "0068qaysibndharihlubna.db.gz",
@@ -379,7 +419,8 @@
    "poet": "قيس لبنى",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 46472,
-   "sha256": "fe32928f70f42e8bdd9f6c39b0c986ecd5ccf9401ef9239d452247414755aebd"
+   "sha256": "fe32928f70f42e8bdd9f6c39b0c986ecd5ccf9401ef9239d452247414755aebd",
+   "tag": "v2"
   },
   {
    "file": "0069diwanabiaswadduali.db.gz",
@@ -387,8 +428,9 @@
    "title": "ديوان أبي الأسود الدؤلي",
    "poet": "أبو الأسود الدؤلي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 95188,
-   "sha256": "b8e7001572c63814f3011f27f756226fc8113b64017550f0274c2b73fa8adaa3"
+   "bytes": 94621,
+   "sha256": "fb64fc432ced1cfa0a551b9cc540c204a937248957ffe1e7eb78fb323120a777",
+   "tag": "v3"
   },
   {
    "file": "0080uqayshirasadi.db.gz",
@@ -397,7 +439,8 @@
    "poet": "الأقيشر السعدي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 25929,
-   "sha256": "5b054d957fc1d13e2b9ed86738767999f122b8fb81e628e6389db7ea8866f288"
+   "sha256": "5b054d957fc1d13e2b9ed86738767999f122b8fb81e628e6389db7ea8866f288",
+   "tag": "v2"
   },
   {
    "file": "0080laylaakhyaliyya.db.gz",
@@ -405,8 +448,9 @@
    "title": "ديوان ليلى الأخيلية",
    "poet": "ليلى الأخيلية",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 35372,
-   "sha256": "f652f7219ff60e9e85600b6f467bdbf8856b9082b5af64f8b7f4ed88d7aee82f"
+   "bytes": 35040,
+   "sha256": "41914737419f7ab9b877491b6cd582ce4cc1acdff966daa48f743bd24ced3a6f",
+   "tag": "v3"
   },
   {
    "file": "0082jamilbuthayna.db.gz",
@@ -415,7 +459,8 @@
    "poet": "جميل بثينة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 86822,
-   "sha256": "7e8d52ec1d44b89c781b072729e87f76b69a86cb278e2763a77cc8aa04583455"
+   "sha256": "7e8d52ec1d44b89c781b072729e87f76b69a86cb278e2763a77cc8aa04583455",
+   "tag": "v2"
   },
   {
    "file": "0090akhtalshacir.db.gz",
@@ -424,7 +469,8 @@
    "poet": "الأخطل",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 238305,
-   "sha256": "ef855a76896b26ab4732f8ead145b6040c6930bd4f982b6d31d067ecd0301bee"
+   "sha256": "ef855a76896b26ab4732f8ead145b6040c6930bd4f982b6d31d067ecd0301bee",
+   "tag": "v2"
   },
   {
    "file": "0090racinumayrishacir.db.gz",
@@ -433,7 +479,8 @@
    "poet": "الراعي النميري",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 158133,
-   "sha256": "47ea21318ae8b0bc5cf7fac149ce9bf0479b4abec89bc3903d38b8e380fdcdd2"
+   "sha256": "47ea21318ae8b0bc5cf7fac149ce9bf0479b4abec89bc3903d38b8e380fdcdd2",
+   "tag": "v2"
   },
   {
    "file": "0090waddahyaman.db.gz",
@@ -442,7 +489,8 @@
    "poet": "وضاح اليمن",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 33415,
-   "sha256": "44366314240361d69a1edbc625939927901d63d3871394c3bfd0dcc5bc6c8955"
+   "sha256": "44366314240361d69a1edbc625939927901d63d3871394c3bfd0dcc5bc6c8955",
+   "tag": "v2"
   },
   {
    "file": "0093ibnabirabica.db.gz",
@@ -451,7 +499,8 @@
    "poet": "عمر بن أبي ربيعة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 365177,
-   "sha256": "a17bcdeced9554c7c4401989bf43eab745038a57edf0ca5b07ce326dc45da6e8"
+   "sha256": "a17bcdeced9554c7c4401989bf43eab745038a57edf0ca5b07ce326dc45da6e8",
+   "tag": "v2"
   },
   {
    "file": "0095cadiibnriqac.db.gz",
@@ -460,7 +509,8 @@
    "poet": "عدي بن الرقاع",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 39508,
-   "sha256": "1db0d204adcdb8d6ff588d0ef1fc065b4c88be07c7b92522e6b4328787437003"
+   "sha256": "1db0d204adcdb8d6ff588d0ef1fc065b4c88be07c7b92522e6b4328787437003",
+   "tag": "v2"
   },
   {
    "file": "ws-65c586f96d.db.gz",
@@ -469,7 +519,8 @@
    "poet": "علي بن الحسين (زين العابدين)",
    "licence": "CC BY-SA 4.0",
    "bytes": 11015,
-   "sha256": "0ce4047cdb9369c2f799b4002caf67b5a552cb8761e0af2a41576e9a960c0060"
+   "sha256": "0ce4047cdb9369c2f799b4002caf67b5a552cb8761e0af2a41576e9a960c0060",
+   "tag": "v2"
   },
   {
    "file": "0105ahwasansari.db.gz",
@@ -478,7 +529,8 @@
    "poet": "الأحوص",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 96957,
-   "sha256": "267d499f8b1f8b6e02dfe708b2d6958befdf21cdf469d5ade1530a99fbb25ad6"
+   "sha256": "267d499f8b1f8b6e02dfe708b2d6958befdf21cdf469d5ade1530a99fbb25ad6",
+   "tag": "v2"
   },
   {
    "file": "0105kuthayyircazza.db.gz",
@@ -487,7 +539,8 @@
    "poet": "كثير عزة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 195728,
-   "sha256": "9b8860fb2824725a0f742761fc2bcce1b598720574b9b777e2196bc25597c342"
+   "sha256": "9b8860fb2824725a0f742761fc2bcce1b598720574b9b777e2196bc25597c342",
+   "tag": "v2"
   },
   {
    "file": "0110farazdaq.db.gz",
@@ -496,7 +549,8 @@
    "poet": "الفرزدق",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 77247,
-   "sha256": "0e15b50b978fa8e9a0adbdcb1e93ade5261244073fa2b0c0cf103c705f6026dc"
+   "sha256": "0e15b50b978fa8e9a0adbdcb1e93ade5261244073fa2b0c0cf103c705f6026dc",
+   "tag": "v2"
   },
   {
    "file": "0110jarirshacir.db.gz",
@@ -505,7 +559,8 @@
    "poet": "جرير",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 509054,
-   "sha256": "2615d36bdbd531077bfa5522a923473116709a32f073dba2c3d62d185ae2fd27"
+   "sha256": "2615d36bdbd531077bfa5522a923473116709a32f073dba2c3d62d185ae2fd27",
+   "tag": "v2"
   },
   {
    "file": "0117dhurumma.db.gz",
@@ -514,7 +569,8 @@
    "poet": "ذو الرمة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 278919,
-   "sha256": "664b02a1792d0a9b519470ada0436fa942eaad37cfe1e1b3d0422c5ca747df6b"
+   "sha256": "664b02a1792d0a9b519470ada0436fa942eaad37cfe1e1b3d0422c5ca747df6b",
+   "tag": "v2"
   },
   {
    "file": "0125tirimmah.db.gz",
@@ -523,7 +579,8 @@
    "poet": "الطرماح",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 148806,
-   "sha256": "76881b84a9de8301e570e9800c4380795ddf313a5a26de8e10e66ce7b8e4ef97"
+   "sha256": "76881b84a9de8301e570e9800c4380795ddf313a5a26de8e10e66ce7b8e4ef97",
+   "tag": "v2"
   },
   {
    "file": "0125nabighashaybani.db.gz",
@@ -532,7 +589,8 @@
    "poet": "النابغة الشيباني",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 126425,
-   "sha256": "44b2540b54205d4774626d6db6bb47548857b00d260f4c6e4a89039f8f3bad2b"
+   "sha256": "44b2540b54205d4774626d6db6bb47548857b00d260f4c6e4a89039f8f3bad2b",
+   "tag": "v2"
   },
   {
    "file": "0130curwaibnudhayna.db.gz",
@@ -541,7 +599,8 @@
    "poet": "عروة بن أذينة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 84551,
-   "sha256": "b1e70c1fb3a3d784f6be30d3b2e0b0f9414fe542892de822f597dded5faf9ce6"
+   "sha256": "b1e70c1fb3a3d784f6be30d3b2e0b0f9414fe542892de822f597dded5faf9ce6",
+   "tag": "v2"
   },
   {
    "file": "0130ibnbashirkhariji.db.gz",
@@ -549,8 +608,9 @@
    "title": "ديوان محمد بن بشير الخارجي",
    "poet": "محمد بن بشير الخارجي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 36238,
-   "sha256": "f388e4f9f3a67061f15f31d92b48d07441aa07f56202b02cf389bfe846697492"
+   "bytes": 36188,
+   "sha256": "d85370f66783bcac4178023c4e61bc5db00d9324b2953e871d340bfa2da2bc6f",
+   "tag": "v3"
   },
   {
    "file": "0167bashsharibnburdshacir.db.gz",
@@ -559,7 +619,8 @@
    "poet": "بشار بن برد",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 648025,
-   "sha256": "00a8c26b1820922fdf26df20d5224d267dba5adefb7997386023f48292ff552d"
+   "sha256": "00a8c26b1820922fdf26df20d5224d267dba5adefb7997386023f48292ff552d",
+   "tag": "v2"
   },
   {
    "file": "0173sayyidhimyari.db.gz",
@@ -567,8 +628,9 @@
    "title": "ديوان السيد الحميري",
    "poet": "السيد الحميري",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 190711,
-   "sha256": "018529737afc368ce50450723d13b6d85c14b986695bfb75ceb5cbf1bbaf4eaf"
+   "bytes": 190654,
+   "sha256": "a6807384ab43ac4988b09c8d13dbdaac8f06c592b03373a8dd86b1b2689ad6ac",
+   "tag": "v3"
   },
   {
    "file": "0180abushamaqmaq.db.gz",
@@ -577,7 +639,8 @@
    "poet": "أبو الشمقمق",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 27490,
-   "sha256": "af64f167c22f12c7475a561c5b4fdd677eea812c59d3c99aac84c2f59dd53422"
+   "sha256": "af64f167c22f12c7475a561c5b4fdd677eea812c59d3c99aac84c2f59dd53422",
+   "tag": "v2"
   },
   {
    "file": "0181ibnmubarak.db.gz",
@@ -586,7 +649,8 @@
    "poet": "ابن المبارك",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 14223,
-   "sha256": "9df8ebe80c179a892906b40cd99b35eb8baf9e6e3f36b65c632101d1652ddf71"
+   "sha256": "9df8ebe80c179a892906b40cd99b35eb8baf9e6e3f36b65c632101d1652ddf71",
+   "tag": "v2"
   },
   {
    "file": "0182marwanibnabihafsa.db.gz",
@@ -595,7 +659,8 @@
    "poet": "مروان ابن أبي حفصة",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
    "bytes": 68965,
-   "sha256": "4492e1af2282def4cf9c1ee1bfd4eeaa6923fdbc6dcdc7d050678408a1af2df8"
+   "sha256": "4492e1af2282def4cf9c1ee1bfd4eeaa6923fdbc6dcdc7d050678408a1af2df8",
+   "tag": "v2"
   },
   {
    "file": "0183abuhayyanumayri.db.gz",
@@ -603,8 +668,9 @@
    "title": "شعر أبي حية النميري",
    "poet": "أبو حية النميري",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 91313,
-   "sha256": "5a2e21d77f8d43ec47075cfdba1abc4cb21748ca71589d9b1ab301fa5017aab3"
+   "bytes": 91111,
+   "sha256": "88133c78dd8cca47b8bda5f33b50c89c3abb277915d13ff60aeedfd5618d6bd2",
+   "tag": "v3"
   },
   {
    "file": "0192ibnahnaf.db.gz",
@@ -613,7 +679,8 @@
    "poet": "أبو الفضل بن الأحنف",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 156804,
-   "sha256": "878014d997aa28e86cdfeaab808564d46226c75422948b0821ca3013e6742d23"
+   "sha256": "878014d997aa28e86cdfeaab808564d46226c75422948b0821ca3013e6742d23",
+   "tag": "v2"
   },
   {
    "file": "0198rabicaraqqi.db.gz",
@@ -621,8 +688,9 @@
    "title": "ديوان ربيعة الرقي",
    "poet": "ربيعة الرقي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 33267,
-   "sha256": "27e8a82cd63179d00bc973bb7a03e6a74bca466ce11fb6862c96ac3bef594b96"
+   "bytes": 33106,
+   "sha256": "21fa6b46b7132bd66fb663948376ec46e06777705590815c2df16ad9db76d71b",
+   "tag": "v3"
   },
   {
    "file": "0200abushis.db.gz",
@@ -631,7 +699,8 @@
    "poet": "أبو الشيص الخزاعي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 49667,
-   "sha256": "c245e69afb36543d50fa2acfa5f8efc8f2124c9a178241e5c35e4c9f2fb63cd9"
+   "sha256": "c245e69afb36543d50fa2acfa5f8efc8f2124c9a178241e5c35e4c9f2fb63cd9",
+   "tag": "v2"
   },
   {
    "file": "0204shafici.db.gz",
@@ -640,7 +709,8 @@
    "poet": "الشافعي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 49525,
-   "sha256": "68dd1c7a047482eda48e8482097ce9a6169a4038b3bd631df20d9ed7f168264a"
+   "sha256": "68dd1c7a047482eda48e8482097ce9a6169a4038b3bd631df20d9ed7f168264a",
+   "tag": "v2"
   },
   {
    "file": "0210culayyabintmahdi.db.gz",
@@ -649,7 +719,8 @@
    "poet": "علية بنت المهدي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 29761,
-   "sha256": "7f1cbcad0321f077ac6f811968082114a02df57e794c2aaf008f5a4fd966fed6"
+   "sha256": "7f1cbcad0321f077ac6f811968082114a02df57e794c2aaf008f5a4fd966fed6",
+   "tag": "v2"
   },
   {
    "file": "0211abucatahiya.db.gz",
@@ -658,7 +729,8 @@
    "poet": "أبو العتاهية",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 124751,
-   "sha256": "337b3caa1dad6a3b15e3e41afda37eef4ae1980f2fdf11d006c91db632ac8a32"
+   "sha256": "337b3caa1dad6a3b15e3e41afda37eef4ae1980f2fdf11d006c91db632ac8a32",
+   "tag": "v2"
   },
   {
    "file": "0213ibnjabalashacir.db.gz",
@@ -667,7 +739,8 @@
    "poet": "علي بن جبلة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 10018,
-   "sha256": "7f3ad74f974a285cc1e77caf3bce94c7985f238511e8e49d9e5df0a0b8887bcd"
+   "sha256": "7f3ad74f974a285cc1e77caf3bce94c7985f238511e8e49d9e5df0a0b8887bcd",
+   "tag": "v2"
   },
   {
    "file": "0215ibnhazimbahili.db.gz",
@@ -675,8 +748,9 @@
    "title": "ديوان محمد بن حازم الباهلي",
    "poet": "محمد بن حازم الباهلي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 46173,
-   "sha256": "e1458c6b8d48885f24a368f7d664cfb8aeef8feaf9006594dcff70c3f3e6437f"
+   "bytes": 46184,
+   "sha256": "27be8fbc77b0ca49db4612b4fbcbf80ed44ef4e31fbf07499ba661683d1d02bd",
+   "tag": "v3"
   },
   {
    "file": "0235dikjinn.db.gz",
@@ -685,7 +759,8 @@
    "poet": "ديك الجن",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 90466,
-   "sha256": "f598885b5909e041847945b0c44bad3280633b3d443e0032b23736b6de786f1a"
+   "sha256": "f598885b5909e041847945b0c44bad3280633b3d443e0032b23736b6de786f1a",
+   "tag": "v2"
   },
   {
    "file": "0239cumaraibncaqil.db.gz",
@@ -693,8 +768,9 @@
    "title": "ديوان عمارة بن عقيل",
    "poet": "عمارة بن عقيل",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 45380,
-   "sha256": "f8b223163bc2218cbd0517516ebe9f5ef26bcf0b8eeb8775227849e084e7d993"
+   "bytes": 45233,
+   "sha256": "dc1120d56e0fe0ab1aa5d49353438cc5740fb7c38431a10a11b0750222fdfb34",
+   "tag": "v3"
   },
   {
    "file": "0240cabdsamadibnmucadhdhal.db.gz",
@@ -703,7 +779,8 @@
    "poet": "عبد الصمد بن المعذل",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 77380,
-   "sha256": "71c502fbb88538757ea01909b64340ffd1960f14983eb1907fe0eb0b51ede5d5"
+   "sha256": "71c502fbb88538757ea01909b64340ffd1960f14983eb1907fe0eb0b51ede5d5",
+   "tag": "v2"
   },
   {
    "file": "0246dicbilkhuzaci.db.gz",
@@ -712,7 +789,8 @@
    "poet": "دعبل الخزاعي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 124285,
-   "sha256": "c2b3c142879e43ed7a8ccc366aa1b29d4e7e58980e147918ac00037ab7a28ac8"
+   "sha256": "c2b3c142879e43ed7a8ccc366aa1b29d4e7e58980e147918ac00037ab7a28ac8",
+   "tag": "v2"
   },
   {
    "file": "ws-309dfe5dd6.db.gz",
@@ -721,7 +799,8 @@
    "poet": "الإمام علي الهادي",
    "licence": "CC BY-SA 4.0",
    "bytes": 2754,
-   "sha256": "9106f1b5472038f9fa763ba8a5ae7a3116042e11d45424f6b72ead14053e20fa"
+   "sha256": "9106f1b5472038f9fa763ba8a5ae7a3116042e11d45424f6b72ead14053e20fa",
+   "tag": "v2"
   },
   {
    "file": "0283ibnrumi.db.gz",
@@ -730,7 +809,8 @@
    "poet": "ابن الرومي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 2967880,
-   "sha256": "4b0214c9927712c53b5e535f9cbb734b0d470b7c27c8f25f6f298c1cd33a26e0"
+   "sha256": "4b0214c9927712c53b5e535f9cbb734b0d470b7c27c8f25f6f298c1cd33a26e0",
+   "tag": "v2"
   },
   {
    "file": "0296ibnmuctazz.db.gz",
@@ -739,7 +819,8 @@
    "poet": "ابن المعتز",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 444124,
-   "sha256": "14f8a4014e51b1787056ff2398e4c051fc1a9ffe5d7ffb0bacf3e964610fe255"
+   "sha256": "14f8a4014e51b1787056ff2398e4c051fc1a9ffe5d7ffb0bacf3e964610fe255",
+   "tag": "v2"
   },
   {
    "file": "0321ibnduraydazdi.db.gz",
@@ -748,7 +829,8 @@
    "poet": "ابن دريد",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 98370,
-   "sha256": "0d20026fabbb0cb710b497c70a491d26698f25e60085ee576d1bc8d72dbe4849"
+   "sha256": "0d20026fabbb0cb710b497c70a491d26698f25e60085ee576d1bc8d72dbe4849",
+   "tag": "v2"
   },
   {
    "file": "0328ibncabdrabbih.db.gz",
@@ -757,7 +839,8 @@
    "poet": "ابن عبد ربه الأندلسي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 183144,
-   "sha256": "adcc11d794f524a144f101aa79926fee977503a07096a3780d91f87f18290274"
+   "sha256": "adcc11d794f524a144f101aa79926fee977503a07096a3780d91f87f18290274",
+   "tag": "v2"
   },
   {
    "file": "0354mutanabbi.sharh-ibnahmadwahidinaysaburi.db.gz",
@@ -766,8 +849,9 @@
    "poet": "المتنبي",
    "commentator": "الواحدي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 611518,
-   "sha256": "f2898deb63ddf8ed85935e95d1587463fd5503a219cf119a53ae421a1ace90ce"
+   "bytes": 598536,
+   "sha256": "ec619bbffd59408e76e539d69586f2e1d80ec7a4a32a58c52ccd3a7f2f33430f",
+   "tag": "v3"
   },
   {
    "file": "0360kushajimshacir.db.gz",
@@ -776,7 +860,8 @@
    "poet": "كشاجم",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 281047,
-   "sha256": "6079c07194561cf252c497ad67c157e58c6e32f18f1d9d79d57f7b6bd8d4bc6f"
+   "sha256": "6079c07194561cf252c497ad67c157e58c6e32f18f1d9d79d57f7b6bd8d4bc6f",
+   "tag": "v2"
   },
   {
    "file": "0362ibnhaniandalusi.db.gz",
@@ -785,7 +870,8 @@
    "poet": "ابن هانئ الأندلسي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 349817,
-   "sha256": "ccd5e405106f8f6dc633c88c4724c8d4658436aa3486de3db6e17d3224f0438e"
+   "sha256": "ccd5e405106f8f6dc633c88c4724c8d4658436aa3486de3db6e17d3224f0438e",
+   "tag": "v2"
   },
   {
    "file": "0362sariraffa.db.gz",
@@ -793,8 +879,9 @@
    "title": "ديوان السري الرفاء",
    "poet": "السري الرفاء",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 655135,
-   "sha256": "08dee1cc9be0437f9dc1316fa3b4bbe94a555e9bdaf2bdd3aeccc81836036586"
+   "bytes": 655058,
+   "sha256": "b8f4e411e089c488e065c09983a7eb71a6224b4b5513ceb03456c17c95089401",
+   "tag": "v3"
   },
   {
    "file": "0380khalidiyyan.db.gz",
@@ -802,8 +889,9 @@
    "title": "ديوان الخالديان",
    "poet": "الخالديان",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 78554,
-   "sha256": "9a5164a4ce2c63d69db870ea559a055acb89ae5099eb71bd4aee912203109665"
+   "bytes": 81092,
+   "sha256": "c3b5eec38765170f794d1822cb4e2316a3e370f5aa3e12284d243484a1a55b7e",
+   "tag": "v3"
   },
   {
    "file": "0385wawadimashqi.db.gz",
@@ -812,7 +900,8 @@
    "poet": "الوأواء الدمشقي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 160635,
-   "sha256": "efed64761844e1645dd8cbd99a228a65858eca55986c4901e786c47f41da702d"
+   "sha256": "efed64761844e1645dd8cbd99a228a65858eca55986c4901e786c47f41da702d",
+   "tag": "v2"
   },
   {
    "file": "0398badiczamanhamadhani.db.gz",
@@ -821,7 +910,8 @@
    "poet": "بديع الزمان الهمذاني",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 146733,
-   "sha256": "b2375c2bd63f3184adc6797b0f5dea0ad02652a4b42507fdb78436467c4c203a"
+   "sha256": "b2375c2bd63f3184adc6797b0f5dea0ad02652a4b42507fdb78436467c4c203a",
+   "tag": "v2"
   },
   {
    "file": "0400ibnmuhammadbusti.db.gz",
@@ -830,7 +920,8 @@
    "poet": "البستي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 9527,
-   "sha256": "c379b117ff8bec365fb458213c1781c0171eb44cc763f1a7f723b2a40e0c6846"
+   "sha256": "c379b117ff8bec365fb458213c1781c0171eb44cc763f1a7f723b2a40e0c6846",
+   "tag": "v2"
   },
   {
    "file": "0406sharifradi.db.gz",
@@ -838,8 +929,9 @@
    "title": "ديوان الشريف الرضي",
    "poet": "الشريف الرضي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1465360,
-   "sha256": "47d4adb2d655559497ac447d51a6ef228fbedf92c9fe4cf17cce6ebb5fb4be5f"
+   "bytes": 1464037,
+   "sha256": "5c6c753b31a137b668158686ccb2c97fa6266cb3362ddfc502a7b18a1dfec93a",
+   "tag": "v3"
   },
   {
    "file": "0416caliibnmuhammadtihami.db.gz",
@@ -848,7 +940,8 @@
    "poet": "علي بن محمد التهامي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 265214,
-   "sha256": "94dfe59c0ea58f93f24a830d8ea5c6ae6d6465409792ba1609a3eeb91c639f69"
+   "sha256": "94dfe59c0ea58f93f24a830d8ea5c6ae6d6465409792ba1609a3eeb91c639f69",
+   "tag": "v2"
   },
   {
    "file": "0421ibndarrajqastali.db.gz",
@@ -857,7 +950,8 @@
    "poet": "ابن دارج القسطلي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 567771,
-   "sha256": "cfe52110118edcf21bbd501aa875aade505cdecad9da36229e0b9dc441bde678"
+   "sha256": "cfe52110118edcf21bbd501aa875aade505cdecad9da36229e0b9dc441bde678",
+   "tag": "v2"
   },
   {
    "file": "0426ibnshuhaydashjaci.db.gz",
@@ -866,7 +960,8 @@
    "poet": "ابن شهيد",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 97292,
-   "sha256": "0c780a5754b66e67d18bc81a722388f8393b8defaf9d17c7b4a02d6dd5c7f80c"
+   "sha256": "0c780a5754b66e67d18bc81a722388f8393b8defaf9d17c7b4a02d6dd5c7f80c",
+   "tag": "v2"
   },
   {
    "file": "0428mihyardaylami.db.gz",
@@ -874,8 +969,9 @@
    "title": "ديوان مهيار الديلمي",
    "poet": "مهيار الديلمي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1969854,
-   "sha256": "5a0ecebe9403ac48e1335d31b8c4442aa9a13860bce8e14023c8d19baafdfeed"
+   "bytes": 1969454,
+   "sha256": "ed099c402289b24cae953d025d74a25b1b72165a5631d0db416719b96398f7fc",
+   "tag": "v3"
   },
   {
    "file": "0429abumansurthacalibi.db.gz",
@@ -884,7 +980,8 @@
    "poet": "الثعالبي، أبو منصور",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 46592,
-   "sha256": "e7681f7615aeb36b052b323c7ae7cf1f1c073834a1c83e86b016a76d4c260a77"
+   "sha256": "e7681f7615aeb36b052b323c7ae7cf1f1c073834a1c83e86b016a76d4c260a77",
+   "tag": "v2"
   },
   {
    "file": "0436abufadlmikali.db.gz",
@@ -892,8 +989,9 @@
    "title": "ديوان أبي الفضل الميكالي",
    "poet": "أبو الفضل الميكالي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 72570,
-   "sha256": "88ae89870563e2c39a2570493256f25d33eb96fbc1807cf8e7b8f5a0918d5d4a"
+   "bytes": 70002,
+   "sha256": "d2c60f59dd99e5b78ab02f7e34b3975170ffc56d59e6a28dbc0bfc2a819c437e",
+   "tag": "v3"
   },
   {
    "file": "0436sharifmurtada.db.gz",
@@ -902,7 +1000,8 @@
    "poet": "الشريف المرتضى",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 1179855,
-   "sha256": "1d58435c111e13cc6506f543a9fc35b73e7c4a4a7f1bc1a59f57259bebc194c0"
+   "sha256": "1d58435c111e13cc6506f543a9fc35b73e7c4a4a7f1bc1a59f57259bebc194c0",
+   "tag": "v2"
   },
   {
    "file": "0457ibnabihasina.db.gz",
@@ -910,8 +1009,9 @@
    "title": "ديوان ابن أبي حصينة",
    "poet": "ابن أبي حصينة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 398798,
-   "sha256": "7cfa09fbe39e23c1896c5c90d6d53464c57d23288dfd2796a7462cdb63496fc7"
+   "bytes": 396013,
+   "sha256": "8bdb1b9643f43c152ea48e03e0bce3af302a9064d747227ff36032a6556f4238",
+   "tag": "v3"
   },
   {
    "file": "0460abuishaqilbiri.db.gz",
@@ -920,7 +1020,8 @@
    "poet": "أبو اسحاق الالبيري",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 85504,
-   "sha256": "713ae3ab6e72c44574fc56a4323d3a4af4a42bbb14d29f57cf3115bc75761b21"
+   "sha256": "713ae3ab6e72c44574fc56a4323d3a4af4a42bbb14d29f57cf3115bc75761b21",
+   "tag": "v2"
   },
   {
    "file": "0463ibnrashiqqayrawani.db.gz",
@@ -929,7 +1030,8 @@
    "poet": "ابن رشيق القيرواني",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 61694,
-   "sha256": "2053611f322dddc48ac84b9751cc8d7f4fdddcbb5a5173ec436343515d624ca3"
+   "sha256": "2053611f322dddc48ac84b9751cc8d7f4fdddcbb5a5173ec436343515d624ca3",
+   "tag": "v2"
   },
   {
    "file": "0466ibnsinankhafaji.db.gz",
@@ -938,7 +1040,8 @@
    "poet": "ابن سنان الخفاجي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 243598,
-   "sha256": "1c0f624f1b913db74485679ac60adfd59835924f1a61822c1535587ebe9ed871"
+   "sha256": "1c0f624f1b913db74485679ac60adfd59835924f1a61822c1535587ebe9ed871",
+   "tag": "v2"
   },
   {
    "file": "0467ibnhasanbakharzi.db.gz",
@@ -947,7 +1050,8 @@
    "poet": "الباخرزي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 127368,
-   "sha256": "d0248549aab1728127b9c4d5587e03947bcbc7680381386037726de1f022b23e"
+   "sha256": "d0248549aab1728127b9c4d5587e03947bcbc7680381386037726de1f022b23e",
+   "tag": "v2"
   },
   {
    "file": "0473ibnhayyus.db.gz",
@@ -956,7 +1060,8 @@
    "poet": "ابن حيوس",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 666128,
-   "sha256": "96edb9c71508446ad1e8e3ce94a9d7a42f57ac146a4aee3b60ebf2c1404ec7e3"
+   "sha256": "96edb9c71508446ad1e8e3ce94a9d7a42f57ac146a4aee3b60ebf2c1404ec7e3",
+   "tag": "v2"
   },
   {
    "file": "0480ibnhaddadqaysi.db.gz",
@@ -965,7 +1070,8 @@
    "poet": "الحداد القيسي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 76313,
-   "sha256": "ebdd1a05f54f2a367d8e9245524f3768d5f768db20ab06c09d1b22e7cca2c7ed"
+   "sha256": "ebdd1a05f54f2a367d8e9245524f3768d5f768db20ab06c09d1b22e7cca2c7ed",
+   "tag": "v2"
   },
   {
    "file": "ws-fdea8766b9.db.gz",
@@ -974,7 +1080,8 @@
    "poet": "المعتمد بن عباد",
    "licence": "CC BY-SA 4.0",
    "bytes": 4919,
-   "sha256": "fdd647eb3e3ac6c4ffa9c5c0c7ef80a657f5ca2287f4480573677a969f4dd625"
+   "sha256": "fdd647eb3e3ac6c4ffa9c5c0c7ef80a657f5ca2287f4480573677a969f4dd625",
+   "tag": "v2"
   },
   {
    "file": "0507abiwardishacir.db.gz",
@@ -983,7 +1090,8 @@
    "poet": "الأبيوردي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 613883,
-   "sha256": "342247a7598e4e9b9b6e564ae0b6af670c8bcb0a773fd1e231ec50f9698c5b59"
+   "sha256": "342247a7598e4e9b9b6e564ae0b6af670c8bcb0a773fd1e231ec50f9698c5b59",
+   "tag": "v2"
   },
   {
    "file": "0517ibnkhayyatshacir.db.gz",
@@ -991,8 +1099,9 @@
    "title": "ديوان ابن الخياط",
    "poet": "ابن الخياط",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 301114,
-   "sha256": "bd7cda18f8b9f348815a56c8dc877926d72862104355c8ce652505f36ade0bce"
+   "bytes": 309623,
+   "sha256": "ebafe74d22282fabcf0aec022511dde3bf26e6aa187c883568e59048a34689d2",
+   "tag": "v3"
   },
   {
    "file": "0527ibnhamdis.db.gz",
@@ -1001,7 +1110,8 @@
    "poet": "عبد الجبار بن حمديس",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 572139,
-   "sha256": "3803dd272475ae33dd7dd0cb3d9e021464c2e139767e94101590d782243fbc84"
+   "sha256": "3803dd272475ae33dd7dd0cb3d9e021464c2e139767e94101590d782243fbc84",
+   "tag": "v2"
   },
   {
    "file": "0528ibnzaqqaqbalansi.db.gz",
@@ -1010,7 +1120,8 @@
    "poet": "ابن الزقاق البلنسي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 87674,
-   "sha256": "62cfde12410d28e732fcefe9f5ace47b408bcc17064202b5136e3269163db925"
+   "sha256": "62cfde12410d28e732fcefe9f5ace47b408bcc17064202b5136e3269163db925",
+   "tag": "v2"
   },
   {
    "file": "0528hakamibnabisalt.db.gz",
@@ -1019,7 +1130,8 @@
    "poet": "الحكم بن أبي الصلت",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 140674,
-   "sha256": "e9cc6fb2d07ae366809bdf70981455060669886d91b4147496b65296e536c727"
+   "sha256": "e9cc6fb2d07ae366809bdf70981455060669886d91b4147496b65296e536c727",
+   "tag": "v2"
   },
   {
    "file": "0533ibnkhafajashacir.db.gz",
@@ -1028,7 +1140,8 @@
    "poet": "ابن خفاجة",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 89203,
-   "sha256": "216df97a7dd311ee1fffc500b682983d35be5dfdf415390d94d00b4b829a07af"
+   "sha256": "216df97a7dd311ee1fffc500b682983d35be5dfdf415390d94d00b4b829a07af",
+   "tag": "v2"
   },
   {
    "file": "0548ibnqaysaranishacir.db.gz",
@@ -1037,7 +1150,8 @@
    "poet": "ابن القيسراني أبو عبد الله",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 218437,
-   "sha256": "016246bed75253e9dcce89141bd8d9e45961c05b54996f680c398cf73b400e37"
+   "sha256": "016246bed75253e9dcce89141bd8d9e45961c05b54996f680c398cf73b400e37",
+   "tag": "v2"
   },
   {
    "file": "0567carqalakalbi.db.gz",
@@ -1046,7 +1160,8 @@
    "poet": "عرقلة الكلبي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 98779,
-   "sha256": "db3b11928afbc8ba6fb42c134e9d486ded8c91e084739e39dda2db0bc3982f72"
+   "sha256": "db3b11928afbc8ba6fb42c134e9d486ded8c91e084739e39dda2db0bc3982f72",
+   "tag": "v2"
   },
   {
    "file": "0572rusafibalansi.db.gz",
@@ -1055,7 +1170,8 @@
    "poet": "الرصافي البلنسي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 66257,
-   "sha256": "6a16b25c94a895fc5090856d120f79eea4f48a437622614cb7db5a3dd79b4508"
+   "sha256": "6a16b25c94a895fc5090856d120f79eea4f48a437622614cb7db5a3dd79b4508",
+   "tag": "v2"
   },
   {
    "file": "ws-44f5154ebe.db.gz",
@@ -1064,7 +1180,8 @@
    "poet": "نشوان بن سعيد الحميري",
    "licence": "CC BY-SA 4.0",
    "bytes": 26610,
-   "sha256": "8c213d892751a27d43ba47bcf9982b6d62b8d09d3af2e7ff89e1d1778ad33102"
+   "sha256": "8c213d892751a27d43ba47bcf9982b6d62b8d09d3af2e7ff89e1d1778ad33102",
+   "tag": "v2"
   },
   {
    "file": "0583sibtibntacawidhishacir.db.gz",
@@ -1073,7 +1190,8 @@
    "poet": "سبط ابن التعاويذي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 359503,
-   "sha256": "ed1434411f1d853ed9568dc2a0dc1124e2880a4d4f91a1eb782dbb521cd63a08"
+   "sha256": "ed1434411f1d853ed9568dc2a0dc1124e2880a4d4f91a1eb782dbb521cd63a08",
+   "tag": "v2"
   },
   {
    "file": "0584ibnmunqidhshayzari.db.gz",
@@ -1082,7 +1200,8 @@
    "poet": "أسامة بن منقذ",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 361594,
-   "sha256": "888c6d00c854729aa71369522c4f3c5b6a5edd643539afadd130ef26f9634842"
+   "sha256": "888c6d00c854729aa71369522c4f3c5b6a5edd643539afadd130ef26f9634842",
+   "tag": "v2"
   },
   {
    "file": "0597cimaddinkatibisfahani.db.gz",
@@ -1091,7 +1210,8 @@
    "poet": "عماد الدين الأصبهاني",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 350031,
-   "sha256": "dd4cceb2057cea81b440a4b6b997778e918f20b5a2eae2afe4b0ef7418f77026"
+   "sha256": "dd4cceb2057cea81b440a4b6b997778e918f20b5a2eae2afe4b0ef7418f77026",
+   "tag": "v2"
   },
   {
    "file": "0619ibnnabih.db.gz",
@@ -1100,7 +1220,8 @@
    "poet": "ابن النبيه",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 180374,
-   "sha256": "0841d289d11836ab7bae611dae7ae92ffcf67ce7f93af520802edf6abe7cfa4d"
+   "sha256": "0841d289d11836ab7bae611dae7ae92ffcf67ce7f93af520802edf6abe7cfa4d",
+   "tag": "v2"
   },
   {
    "file": "0630ibncunayn.db.gz",
@@ -1109,7 +1230,8 @@
    "poet": "ابن عنين",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 192741,
-   "sha256": "999cfa235247541ff25d4937b8f493d34eb3b8c18b593a4e65734e777e6fbe05"
+   "sha256": "999cfa235247541ff25d4937b8f493d34eb3b8c18b593a4e65734e777e6fbe05",
+   "tag": "v2"
   },
   {
    "file": "0638ibncarabi.db.gz",
@@ -1118,7 +1240,8 @@
    "poet": "محيي الدين بن عربي",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
    "bytes": 798352,
-   "sha256": "6a68b807b97f828ffe66d5e3cd3e0f0344662a505807506e0a98e035fcf63f43"
+   "sha256": "6a68b807b97f828ffe66d5e3cd3e0f0344662a505807506e0a98e035fcf63f43",
+   "tag": "v2"
   },
   {
    "file": "0649ibnsahlandalusi.db.gz",
@@ -1127,7 +1250,8 @@
    "poet": "ابن سهل الأندلسي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 224136,
-   "sha256": "d7111773356817924e554413e55e4078838b21d1dabf534f8136580786ba627c"
+   "sha256": "d7111773356817924e554413e55e4078838b21d1dabf534f8136580786ba627c",
+   "tag": "v2"
   },
   {
    "file": "0656bahadinzuhayr.db.gz",
@@ -1136,7 +1260,8 @@
    "poet": "بهاء الدين زهير",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 333769,
-   "sha256": "ff151ccd016d06d3abba1beccc75e9806e5ac8605612b596a78e0e3cf18f7ddd"
+   "sha256": "ff151ccd016d06d3abba1beccc75e9806e5ac8605612b596a78e0e3cf18f7ddd",
+   "tag": "v2"
   },
   {
    "file": "0688shabzarif.db.gz",
@@ -1145,7 +1270,8 @@
    "poet": "الشاب الظريف",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 243285,
-   "sha256": "5c89ee31b611425c8f35e0fd70052de6a275b632ae3897709452aebc74c29908"
+   "sha256": "5c89ee31b611425c8f35e0fd70052de6a275b632ae3897709452aebc74c29908",
+   "tag": "v2"
   },
   {
    "file": "0696sharafdinbusiri.db.gz",
@@ -1154,7 +1280,8 @@
    "poet": "البوصيري شرف الدين",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 272069,
-   "sha256": "ce26456e054756ac3b37e90584b20435f7c5e0034e2dd6f00f70e64e5b253ed7"
+   "sha256": "ce26456e054756ac3b37e90584b20435f7c5e0034e2dd6f00f70e64e5b253ed7",
+   "tag": "v2"
   },
   {
    "file": "0750safidinhilli.db.gz",
@@ -1163,7 +1290,8 @@
    "poet": "صفي الدين الحلي",
    "licence": "CC BY-NC-SA 4.0 (OpenITI) + CC BY-SA 4.0 (ويكي مصدر)",
    "bytes": 784995,
-   "sha256": "5bb09ccff52066517f010f17c307e9552ee82408d56611beea42ff58575adef6"
+   "sha256": "5bb09ccff52066517f010f17c307e9552ee82408d56611beea42ff58575adef6",
+   "tag": "v2"
   },
   {
    "file": "0768ibnnubatashacir.db.gz",
@@ -1171,8 +1299,9 @@
    "title": "ديوان ابن نباتة المصري",
    "poet": "ابن نباتة",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1217777,
-   "sha256": "b6fbb5e1cbf1595489a2e48ac191325eda46012c1308b9be3c696566e32fb451"
+   "bytes": 1217879,
+   "sha256": "dd7e48e3063ccf72fe1c13a03972f888702b150281ee5eae79f0190f0c4fe844",
+   "tag": "v3"
   },
   {
    "file": "0776lisandinibnkhatib.db.gz",
@@ -1181,7 +1310,8 @@
    "poet": "لسان الدين بن الخطيب",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 464556,
-   "sha256": "87bad5b2e5b3dfae3afaf8d3233dc35d9d9bf723ab9bb7aed56dd707905c72d9"
+   "sha256": "87bad5b2e5b3dfae3afaf8d3233dc35d9d9bf723ab9bb7aed56dd707905c72d9",
+   "tag": "v2"
   },
   {
    "file": "0795ibnzumruq.db.gz",
@@ -1190,7 +1320,8 @@
    "poet": "ابن زمرك",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 293623,
-   "sha256": "d33094f276843e4f771a97a904fa0fdc156e4b59e0156cf220edd7df78dff25e"
+   "sha256": "d33094f276843e4f771a97a904fa0fdc156e4b59e0156cf220edd7df78dff25e",
+   "tag": "v2"
   },
   {
    "file": "0830buraciyamanishacir.db.gz",
@@ -1198,8 +1329,9 @@
    "title": "ديوان البرعي",
    "poet": "البرعي",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 381208,
-   "sha256": "becb4a012e6cd325ceeab350493096612175fd81418ca0d0db9c887dbaed9eb0"
+   "bytes": 381110,
+   "sha256": "68704147b012eee876896c77a882065e9cf0dac88b1e45062537380c4050ca0c",
+   "tag": "v3"
   },
   {
    "file": "1079habalshacir.db.gz",
@@ -1208,7 +1340,8 @@
    "poet": "الهبل",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 349128,
-   "sha256": "76bbe6bca46e5125e1ed3d95078de530e5cd323d1d72fe51d3651c2459026ff6"
+   "sha256": "76bbe6bca46e5125e1ed3d95078de530e5cd323d1d72fe51d3651c2459026ff6",
+   "tag": "v2"
   },
   {
    "file": "1087ibnmactuqshacir.db.gz",
@@ -1217,7 +1350,8 @@
    "poet": "ابن معتوق",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 346928,
-   "sha256": "d74c9bd92f9ede31bc8de0971d4e33d9466616d3e5a44b435eb1a9e4bca4bb49"
+   "sha256": "d74c9bd92f9ede31bc8de0971d4e33d9466616d3e5a44b435eb1a9e4bca4bb49",
+   "tag": "v2"
   },
   {
    "file": "1119ibnmacsum.db.gz",
@@ -1226,7 +1360,8 @@
    "poet": "ابن معصوم المدني",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 387628,
-   "sha256": "6ad54877e9f0453a5836eb0b4741888206c3f12216076cf227b28fd5fd3afecd"
+   "sha256": "6ad54877e9f0453a5836eb0b4741888206c3f12216076cf227b28fd5fd3afecd",
+   "tag": "v2"
   },
   {
    "file": "1143cabdghaninabulusi.db.gz",
@@ -1234,8 +1369,9 @@
    "title": "ديوان عبد الغني النابلسي",
    "poet": "النابلسي، عبد الغني",
    "licence": "CC BY-NC-SA 4.0",
-   "bytes": 1049300,
-   "sha256": "efe967fdea5a7278ddd848a477df9ea3089f1d94acbf1a1fe4575cfbfd225b42"
+   "bytes": 1049010,
+   "sha256": "95ff40486a44b0fd31232fb0c460e3c6842f3e29d1f080f9886eb5d96904a54f",
+   "tag": "v3"
   },
   {
    "file": "ws-e06863182a.db.gz",
@@ -1244,7 +1380,8 @@
    "poet": "الجيلالي السباعي",
    "licence": "CC BY-SA 4.0",
    "bytes": 7787,
-   "sha256": "86798d819a37a193f9ceffff65b8c0cc7bbeb69f9d0835e3513766341f4ad20d"
+   "sha256": "86798d819a37a193f9ceffff65b8c0cc7bbeb69f9d0835e3513766341f4ad20d",
+   "tag": "v2"
   },
   {
    "file": "ws-0a774c9536.db.gz",
@@ -1253,7 +1390,8 @@
    "poet": "عثمان بن سند",
    "licence": "CC BY-SA 4.0",
    "bytes": 209881,
-   "sha256": "803b990480bd57f5f1bcc9bdd877ea5c3ccfbe261c8cbe25be678a9a348a328b"
+   "sha256": "803b990480bd57f5f1bcc9bdd877ea5c3ccfbe261c8cbe25be678a9a348a328b",
+   "tag": "v2"
   },
   {
    "file": "1264calinabhanitanufi.db.gz",
@@ -1262,7 +1400,8 @@
    "poet": "علي بن ناصر النبهاني التنوفي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 41238,
-   "sha256": "fb1b2fd644e982804e5c0032bca5b51fb8fe6376917f728debc28e09096d9428"
+   "sha256": "fb1b2fd644e982804e5c0032bca5b51fb8fe6376917f728debc28e09096d9428",
+   "tag": "v2"
   },
   {
    "file": "1285ibnmushrifshacir.db.gz",
@@ -1271,7 +1410,8 @@
    "poet": "ابن مشرف",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 340672,
-   "sha256": "c2dad372154d5162f8cb293921e1fac30447eb6688921a407095ea46100b74dc"
+   "sha256": "c2dad372154d5162f8cb293921e1fac30447eb6688921a407095ea46100b74dc",
+   "tag": "v2"
   },
   {
    "file": "1290cabdghaffarakhras.db.gz",
@@ -1280,7 +1420,8 @@
    "poet": "عبد الغفار الأخرس",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 1013084,
-   "sha256": "0e7315b7c02c2cdb831ff7e10c81107ccc3a97ee449292516d241e94fc3f3d29"
+   "sha256": "0e7315b7c02c2cdb831ff7e10c81107ccc3a97ee449292516d241e94fc3f3d29",
+   "tag": "v2"
   },
   {
    "file": "1304haydaribnsulaymanhilli.db.gz",
@@ -1289,7 +1430,8 @@
    "poet": "حيدر بن سليمان الحلي",
    "licence": "CC BY-NC-SA 4.0",
    "bytes": 691815,
-   "sha256": "15104b304d634eb0bc4f741e684b19ce5c61dfe4f5cdcc08cbc75adfcd0ff26c"
+   "sha256": "15104b304d634eb0bc4f741e684b19ce5c61dfe4f5cdcc08cbc75adfcd0ff26c",
+   "tag": "v2"
   }
  ]
 }
